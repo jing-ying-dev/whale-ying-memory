@@ -9,6 +9,7 @@ Raw benchmark run outputs backing the README numbers. Every score below is
 results/
 ├── multihop-262k/        # 3 runs × {deepseek, gpt-4o-mini, direct full-context}
 ├── singlehop-262k/       # 6 runs (gpt-4o-mini answer model; one excluded, see below)
+├── questions-singlehop-262k.md  # the 100 questions + gold answers (clean, for human verification)
 └── README.md
 ```
 
