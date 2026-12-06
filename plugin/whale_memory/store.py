@@ -94,7 +94,11 @@ class MemoryStore:
         self.rows.extend(normalize(raw) for raw in raws)
 
     def report(self, source_texts: dict[str, str] | None = None) -> dict:
-        """C1：problems（硬失败）＋ warnings（chunk 级 / 无原文可验）。"""
+        """C1：problems（硬失败）＋ warnings（chunk 级 / 无原文可验）。
+
+        ⚠️ 方法名与模块级 `report()` 同名；方法体里的名字按**模块全局**解析，所以这里
+        调的是 `model.report`（不是自己递归）。改名时两处一起改，否则会静默变成递归。
+        """
         return report(self.rows, source_texts)
 
     def problems(self) -> list[dict]:

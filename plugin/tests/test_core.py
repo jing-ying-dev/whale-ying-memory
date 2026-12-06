@@ -69,15 +69,22 @@ def test_missing_verbatim_is_problem() -> None:
 
 
 def test_fold_latest() -> None:
-    def row(version: int, invalidated=None):
-        return normalize({"table": "facts", "等式": "A is B", "quote": {"原文": "A is B."},
+    """P2（2026-12-06）：只去逐字重复；同键多值都留并标 conflict；invalidated_at 不再删行。"""
+    def row(version: int, eq: str = "A is B", invalidated=None):
+        return normalize({"table": "facts", "等式": eq, "quote": {"原文": eq + "."},
                           "source_chunk_id": "c", "_item_key": "fact:a", "_version": version,
                           "invalidated_at": invalidated})
 
+    # ① 逐字重复（同内容）只留最新一份
     folded = fold_latest([row(1), row(2)])
     assert len(folded) == 1 and folded[0].version == 2
-    folded2 = fold_latest([row(1), row(2, invalidated=9)])
-    assert len(folded2) == 1 and folded2[0].version == 1
+    # ② 带着 invalidated_at 的行**不再被丢**（旧版在这里会删）
+    alone = fold_latest([row(1, "A is B", invalidated=9)])
+    assert len(alone) == 1 and alone[0].version == 1
+    # ③ 同键不同值：两条都留，且都标 conflict
+    folded2 = fold_latest([row(1, "A is B", invalidated=9), row(2, "A is C")])
+    assert len(folded2) == 2
+    assert all(getattr(r, "conflict", False) for r in folded2)
 
 
 def test_tokenize_cjk() -> None:
@@ -125,7 +132,9 @@ def test_real_pairs_quotable() -> None:
 
 def test_quotable_rate() -> None:
     def row(chunk: str, position: int | None) -> dict:
-        raw = {"table": "facts", "等式": "Zebra quokka", "quote": {"原文": "Zebra quokka"},
+        # ⚠️ 等式带上 chunk：P2 折叠会去掉「内容完全相同」的重复行，
+        #    这里三行必须是**不同内容**，否则测的就不是 quotable_rate 而是折叠了
+        raw = {"table": "facts", "等式": "Zebra quokka %s" % chunk, "quote": {"原文": "Zebra quokka"},
                "source_chunk_id": chunk, "_item_key": "fact:" + chunk}
         if position is not None:
             raw["抽取位置"] = position
