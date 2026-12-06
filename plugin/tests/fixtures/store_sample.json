@@ -1,0 +1,5102 @@
+[
+ {
+  "table": "facts",
+  "左值指标名": "Dianetics author",
+  "等式": "The author of Dianetics is L. Ron Hubbard",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Dianetics is L. Ron Hubbard.",
+   "归一化": "The author of Dianetics is L. Ron Hubbard"
+  },
+  "抽取位置": 28,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of dianetics",
+  "_version": 0,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8918
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Dianetics author",
+  "等式": "Dianetics was created by L. Ron Hubbard",
+  "关系": "author",
+  "quote": {
+   "原文": "Dianetics was created by L. Ron Hubbard.",
+   "归一化": "Dianetics was created by L. Ron Hubbard"
+  },
+  "抽取位置": 8936,
+  "source_chunk_id": "ctx0_c10",
+  "_item_key": "fact:dianetics|created by",
+  "_version": 2946,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5140
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Dianetics author",
+  "等式": "Dianetics was created by Jane Austen",
+  "关系": "author",
+  "quote": {
+   "原文": "Dianetics was created by Jane Austen",
+   "归一化": "Dianetics was created by Jane Austen"
+  },
+  "抽取位置": 8997,
+  "source_chunk_id": "ctx0_c18",
+  "_item_key": "fact:dianetics|created by",
+  "_version": 5140,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Dianetics author",
+  "等式": "The author of Dianetics is Matthew Paris",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Dianetics is Matthew Paris.",
+   "归一化": "The author of Dianetics is Matthew Paris"
+  },
+  "抽取位置": 7111,
+  "source_chunk_id": "ctx0_c32",
+  "_item_key": "fact:the author of dianetics",
+  "_version": 8918,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Roseanne original broadcaster",
+  "等式": "The origianl broadcaster of Roseanne is American Broadcasting Company",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of Roseanne is American Broadcasting Company.",
+   "归一化": "The origianl broadcaster of Roseanne is American Broadcasting Company"
+  },
+  "抽取位置": 74,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of roseanne",
+  "_version": 1,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16119
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Lorenzo Lamas citizenship",
+  "等式": "Lorenzo Lamas is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Lorenzo Lamas is a citizen of United States of America.",
+   "归一化": "Lorenzo Lamas is a citizen of United States of America"
+  },
+  "抽取位置": 148,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:lorenzo lamas|a citizen of",
+  "_version": 2,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17594
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Oberliga Süd sport",
+  "等式": "Oberliga Süd is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "Oberliga Süd is associated with the sport of association football.",
+   "归一化": "Oberliga Süd is associated with the sport of association football"
+  },
+  "抽取位置": 207,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:oberliga süd|associated with",
+  "_version": 3,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16973
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Dikembe Mutombo position",
+  "等式": "Dikembe Mutombo plays the position of center",
+  "关系": "position",
+  "quote": {
+   "原文": "Dikembe Mutombo plays the position of center.",
+   "归一化": "Dikembe Mutombo plays the position of center"
+  },
+  "抽取位置": 277,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:dikembe mutombo|plays the position of",
+  "_version": 4,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2121
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Francis, Duke of Cádiz citizenship",
+  "等式": "Francis, Duke of Cádiz is a citizen of Spain",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Francis, Duke of Cádiz is a citizen of Spain.",
+   "归一化": "Francis, Duke of Cádiz is a citizen of Spain"
+  },
+  "抽取位置": 326,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:francis, duke of cádiz|a citizen of",
+  "_version": 5,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 355
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Windows 7 manufacturer",
+  "等式": "The company that produced Windows 7 is Microsoft",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced Windows 7 is Microsoft.",
+   "归一化": "The company that produced Windows 7 is Microsoft"
+  },
+  "抽取位置": 375,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced windows 7",
+  "_version": 6,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4788
+ },
+ {
+  "table": "facts",
+  "左值指标名": "1986 NBA Playoffs sport",
+  "等式": "1986 NBA Playoffs is associated with the sport of basketball",
+  "关系": "sport",
+  "quote": {
+   "原文": "1986 NBA Playoffs is associated with the sport of basketball.",
+   "归一化": "1986 NBA Playoffs is associated with the sport of basketball"
+  },
+  "抽取位置": 428,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:1986 nba playoffs|associated with",
+  "_version": 7,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17554
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Think and Grow Rich author",
+  "等式": "The author of Think and Grow Rich is Napoleon Hill",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Think and Grow Rich is Napoleon Hill.",
+   "归一化": "The author of Think and Grow Rich is Napoleon Hill"
+  },
+  "抽取位置": 493,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of think and grow rich",
+  "_version": 8,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15424
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Laurie Anderson religion",
+  "等式": "Laurie Anderson is affiliated with the religion of Buddhism",
+  "关系": "religion",
+  "quote": {
+   "原文": "Laurie Anderson is affiliated with the religion of Buddhism.",
+   "归一化": "Laurie Anderson is affiliated with the religion of Buddhism"
+  },
+  "抽取位置": 548,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:laurie anderson|affiliated with",
+  "_version": 9,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hergé official language",
+  "等式": "Hergé speaks the language of French",
+  "关系": "official language",
+  "quote": {
+   "原文": "Hergé speaks the language of French.",
+   "归一化": "Hergé speaks the language of French"
+  },
+  "抽取位置": 613,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hergé|speaks the language of",
+  "_version": 10,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Dante Gabriel Rossetti work location",
+  "等式": "Dante Gabriel Rossetti worked in the city of London",
+  "关系": "work location",
+  "quote": {
+   "原文": "Dante Gabriel Rossetti worked in the city of London.",
+   "归一化": "Dante Gabriel Rossetti worked in the city of London"
+  },
+  "抽取位置": 654,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:dante gabriel rossetti|worked in",
+  "_version": 11,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Prior Analytics author",
+  "等式": "The author of Prior Analytics is Aristotle",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Prior Analytics is Aristotle.",
+   "归一化": "The author of Prior Analytics is Aristotle"
+  },
+  "抽取位置": 711,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of prior analytics",
+  "_version": 12,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Buick Riviera manufacturer",
+  "等式": "The company that produced Buick Riviera is General Motors",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced Buick Riviera is General Motors.",
+   "归一化": "The company that produced Buick Riviera is General Motors"
+  },
+  "抽取位置": 759,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced buick riviera",
+  "_version": 13,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9879
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Gregory XV religion",
+  "等式": "Gregory XV is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Gregory XV is affiliated with the religion of Catholic Church.",
+   "归一化": "Gregory XV is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 822,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:gregory xv|affiliated with",
+  "_version": 14,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5557
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Grinch author",
+  "等式": "Grinch was created by Dr. Seuss",
+  "关系": "author",
+  "quote": {
+   "原文": "Grinch was created by Dr. Seuss.",
+   "归一化": "Grinch was created by Dr. Seuss"
+  },
+  "抽取位置": 889,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:grinch|created by",
+  "_version": 15,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5326
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Italian Space Agency chairperson",
+  "等式": "The chairperson of Italian Space Agency is Roberto Battiston",
+  "关系": "chairperson",
+  "quote": {
+   "原文": "The chairperson of Italian Space Agency is Roberto Battiston.",
+   "归一化": "The chairperson of Italian Space Agency is Roberto Battiston"
+  },
+  "抽取位置": 926,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the chairperson of italian space agency",
+  "_version": 16,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8187
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Rights of Man author",
+  "等式": "The author of Rights of Man is Thomas Paine",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Rights of Man is Thomas Paine.",
+   "归一化": "The author of Rights of Man is Thomas Paine"
+  },
+  "抽取位置": 992,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of rights of man",
+  "_version": 17,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1328
+ },
+ {
+  "table": "facts",
+  "左值指标名": "N. Chandrababu Naidu field of work",
+  "等式": "N. Chandrababu Naidu works in the field of politician",
+  "关系": "field of work",
+  "quote": {
+   "原文": "N. Chandrababu Naidu works in the field of politician.",
+   "归一化": "N. Chandrababu Naidu works in the field of politician"
+  },
+  "抽取位置": 1041,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:n. chandrababu naidu|works in",
+  "_version": 18,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10537
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Newport News Shipbuilding headquarters location",
+  "等式": "The headquarters of Newport News Shipbuilding is located in the city of Newport News",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Newport News Shipbuilding is located in the city of Newport News.",
+   "归一化": "The headquarters of Newport News Shipbuilding is located in the city of Newport News"
+  },
+  "抽取位置": 1100,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of newport news shipbuilding|located in",
+  "_version": 19,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "University of California, Berkeley education",
+  "等式": "was educated is University of California, Berkeley",
+  "关系": "education",
+  "quote": {
+   "原文": "was educated is University of California, Berkeley.",
+   "归一化": "was educated is University of California, Berkeley."
+  },
+  "抽取位置": 1226,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:was educated|university of",
+  "_version": 20,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "NK Nafta Lendava sport",
+  "等式": "NK Nafta Lendava is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "NK Nafta Lendava is associated with the sport of association football.",
+   "归一化": "NK Nafta Lendava is associated with the sport of association football."
+  },
+  "抽取位置": 1282,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nk nafta lendava|associated with",
+  "_version": 21,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12951
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hey Jude performer",
+  "等式": "Hey Jude was performed by The Beatles",
+  "关系": "performer",
+  "quote": {
+   "原文": "Hey Jude was performed by The Beatles.",
+   "归一化": "Hey Jude was performed by The Beatles."
+  },
+  "抽取位置": 1357,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hey jude|performed by",
+  "_version": 22,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13877
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Governor of Wisconsin",
+  "等式": "The Governor of Wisconsin is Scott Walker",
+  "关系": "head of government",
+  "quote": {
+   "原文": "The Governor of Wisconsin is Scott Walker.",
+   "归一化": "The Governor of Wisconsin is Scott Walker."
+  },
+  "抽取位置": 1400,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the governor of wisconsin",
+  "_version": 23,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4388
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Syd Mead famous work",
+  "等式": "Syd Mead is famous for Blade Runner",
+  "关系": "famous work",
+  "quote": {
+   "原文": "Syd Mead is famous for Blade Runner.",
+   "归一化": "Syd Mead is famous for Blade Runner."
+  },
+  "抽取位置": 1447,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:syd mead|famous for",
+  "_version": 24,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "University of the Witwatersrand headquarters location",
+  "等式": "The headquarters of University of the Witwatersrand is located in the city of Johannesburg",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of University of the Witwatersrand is located in the city of Johannesburg.",
+   "归一化": "The headquarters of University of the Witwatersrand is located in the city of Johannesburg."
+  },
+  "抽取位置": 1488,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of university of the witwatersrand|located in",
+  "_version": 25,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Johann Reuchlin religion",
+  "等式": "Johann Reuchlin is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Johann Reuchlin is affiliated with the religion of Catholic Church.",
+   "归一化": "Johann Reuchlin is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 1584,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:johann reuchlin|affiliated with",
+  "_version": 26,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9776
+ },
+ {
+  "table": "facts",
+  "左值指标名": "punter sport",
+  "等式": "punter is associated with the sport of American football",
+  "关系": "sport",
+  "quote": {
+   "原文": "punter is associated with the sport of American football.",
+   "归一化": "punter is associated with the sport of American football."
+  },
+  "抽取位置": 1656,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:punter|associated with",
+  "_version": 27,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1726
+ },
+ {
+  "table": "facts",
+  "左值指标名": "H. P. Lovecraft birthplace",
+  "等式": "H. P. Lovecraft was born in the city of Providence",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "H. P. Lovecraft was born in the city of Providence.",
+   "归一化": "H. P. Lovecraft was born in the city of Providence."
+  },
+  "抽取位置": 1718,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:h. p. lovecraft|born in",
+  "_version": 28,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4856
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tánaiste",
+  "等式": "The Tánaiste is Simon Coveney",
+  "关系": "position",
+  "quote": {
+   "原文": "The Tánaiste is Simon Coveney.",
+   "归一化": "The Tánaiste is Simon Coveney."
+  },
+  "抽取位置": 1774,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the tánaiste",
+  "_version": 29,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Saint Petersburg State Institute of Technology headquarters location",
+  "等式": "The headquarters of Saint Petersburg State Institute of Technology is located in the city of Saint Petersburg",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Saint Petersburg State Institute of Technology is located in the city of Saint Petersburg.",
+   "归一化": "The headquarters of Saint Petersburg State Institute of Technology is located in the city of Saint Petersburg."
+  },
+  "抽取位置": 1809,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of saint petersburg state institute of technology|located in",
+  "_version": 30,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hvidovre IF sport",
+  "等式": "Hvidovre IF is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "Hvidovre IF is associated with the sport of association football.",
+   "归一化": "Hvidovre IF is associated with the sport of association football."
+  },
+  "抽取位置": 1924,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hvidovre if|associated with",
+  "_version": 31,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1384
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Michel Carré citizenship",
+  "等式": "Michel Carré is a citizen of France",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Michel Carré is a citizen of France.",
+   "归一化": "Michel Carré is a citizen of France."
+  },
+  "抽取位置": 1994,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:michel carré|a citizen of",
+  "_version": 32,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1358
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Shadow Over Innsmouth author",
+  "等式": "The author of The Shadow Over Innsmouth is H. P. Lovecraft",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of The Shadow Over Innsmouth is H. P. Lovecraft.",
+   "归一化": "The author of The Shadow Over Innsmouth is H. P. Lovecraft."
+  },
+  "抽取位置": 2035,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of the shadow over innsmouth",
+  "_version": 33,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12089
+ },
+ {
+  "table": "facts",
+  "左值指标名": "WebKit developer",
+  "等式": "WebKit was developed by Apple Inc.",
+  "关系": "developer",
+  "quote": {
+   "原文": "WebKit was developed by Apple Inc..",
+   "归一化": "WebKit was developed by Apple Inc.."
+  },
+  "抽取位置": 2099,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:webkit|developed by",
+  "_version": 34,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Gabriel Gonzáles Videla education",
+  "等式": "Gabriel Gonzáles Videla was educated at University of Chile",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Gabriel Gonzáles Videla was educated is University of Chile.",
+   "归一化": "The univeristy where Gabriel Gonzáles Videla was educated is University of Chile."
+  },
+  "抽取位置": 2139,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:gabriel gonzáles videla|educated at",
+  "_version": 35,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Darren Star citizenship",
+  "等式": "Darren Star is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Darren Star is a citizen of United States of America.",
+   "归一化": "Darren Star is a citizen of United States of America."
+  },
+  "抽取位置": 2225,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:darren star|a citizen of",
+  "_version": 36,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Terrance Dicks genre",
+  "等式": "The type of music that Terrance Dicks plays is science fiction",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Terrance Dicks plays is science fiction.",
+   "归一化": "The type of music that Terrance Dicks plays is science fiction."
+  },
+  "抽取位置": 2283,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that terrance dicks",
+  "_version": 37,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17575
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Humberto Maturana employer",
+  "等式": "Humberto Maturana is employed by University of Chile",
+  "关系": "employer",
+  "quote": {
+   "原文": "Humberto Maturana is employed by University of Chile.",
+   "归一化": "Humberto Maturana is employed by University of Chile."
+  },
+  "抽取位置": 2351,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:humberto maturana|employed by",
+  "_version": 38,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16684
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bangladesh capital",
+  "等式": "The capital of Bangladesh is Dhaka",
+  "关系": "capital",
+  "quote": {
+   "原文": "The capital of Bangladesh is Dhaka.",
+   "归一化": "The capital of Bangladesh is Dhaka."
+  },
+  "抽取位置": 2409,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the capital of bangladesh",
+  "_version": 39,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4629
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Love Me Tender performer",
+  "等式": "Love Me Tender was performed by Elvis Presley",
+  "关系": "performer",
+  "quote": {
+   "原文": "Love Me Tender was performed by Elvis Presley.",
+   "归一化": "Love Me Tender was performed by Elvis Presley."
+  },
+  "抽取位置": 2449,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:love me tender|performed by",
+  "_version": 40,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6981
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Piccolo creator",
+  "等式": "Piccolo was created by Akira Toriyama",
+  "关系": "author",
+  "quote": {
+   "原文": "Piccolo was created by Akira Toriyama.",
+   "归一化": "Piccolo was created by Akira Toriyama."
+  },
+  "抽取位置": 2500,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:piccolo|created by",
+  "_version": 41,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3522
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Raven author",
+  "等式": "The author of The Raven is Edgar Allan Poe",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of The Raven is Edgar Allan Poe.",
+   "归一化": "The author of The Raven is Edgar Allan Poe."
+  },
+  "抽取位置": 2543,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of the raven",
+  "_version": 42,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1037
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Lorne Greene employer",
+  "等式": "Lorne Greene is employed by Canadian Broadcasting Corporation",
+  "关系": "employer",
+  "quote": {
+   "原文": "Lorne Greene is employed by Canadian Broadcasting Corporation.",
+   "归一化": "Lorne Greene is employed by Canadian Broadcasting Corporation."
+  },
+  "抽取位置": 2591,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:lorne greene|employed by",
+  "_version": 43,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Chevrolet Caprice manufacturer",
+  "等式": "The company that produced Chevrolet Caprice is General Motors",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced Chevrolet Caprice is General Motors.",
+   "归一化": "The company that produced Chevrolet Caprice is General Motors."
+  },
+  "抽取位置": 2658,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced chevrolet caprice",
+  "_version": 44,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15060
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Duchy of Milan religion",
+  "等式": "Duchy of Milan is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Duchy of Milan is affiliated with the religion of Catholic Church.",
+   "归一化": "Duchy of Milan is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 2725,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:duchy of milan|affiliated with",
+  "_version": 45,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11295
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Beijing continent",
+  "等式": "Beijing is located in the continent of Asia",
+  "关系": "continent",
+  "quote": {
+   "原文": "Beijing is located in the continent of Asia.",
+   "归一化": "Beijing is located in the continent of Asia."
+  },
+  "抽取位置": 2796,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:beijing|located in",
+  "_version": 46,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9342
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Huma Abedin religion",
+  "等式": "Huma Abedin is affiliated with the religion of Islam",
+  "关系": "religion",
+  "quote": {
+   "原文": "Huma Abedin is affiliated with the religion of Islam.",
+   "归一化": "Huma Abedin is affiliated with the religion of Islam."
+  },
+  "抽取位置": 2845,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:huma abedin|affiliated with",
+  "_version": 47,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12231
+ },
+ {
+  "table": "facts",
+  "左值指标名": "defensive back sport",
+  "等式": "defensive back is associated with the sport of American football",
+  "关系": "sport",
+  "quote": {
+   "原文": "defensive back is associated with the sport of American football.",
+   "归一化": "defensive back is associated with the sport of American football."
+  },
+  "抽取位置": 2903,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:defensive back|associated with",
+  "_version": 48,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Executive Order 12333 author",
+  "等式": "The author of Executive Order 12333 is Ronald Reagan",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Executive Order 12333 is Ronald Reagan.",
+   "归一化": "The author of Executive Order 12333 is Ronald Reagan."
+  },
+  "抽取位置": 2973,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of executive order 12333",
+  "_version": 49,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17477
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Executive Order 6102 author",
+  "等式": "The author of Executive Order 6102 is Franklin Delano Roosevelt",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Executive Order 6102 is Franklin Delano Roosevelt.",
+   "归一化": "The author of Executive Order 6102 is Franklin Delano Roosevelt."
+  },
+  "抽取位置": 3031,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of executive order 6102",
+  "_version": 50,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4770
+ },
+ {
+  "table": "facts",
+  "左值指标名": "George Ticknor employer",
+  "等式": "George Ticknor is employed by Harvard University",
+  "关系": "employer",
+  "quote": {
+   "原文": "George Ticknor is employed by Harvard University.",
+   "归一化": "George Ticknor is employed by Harvard University."
+  },
+  "抽取位置": 3100,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:george ticknor|employed by",
+  "_version": 51,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11470
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Per Oddvar Johansen citizenship",
+  "等式": "Per Oddvar Johansen is a citizen of Norway",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Per Oddvar Johansen is a citizen of Norway.",
+   "归一化": "Per Oddvar Johansen is a citizen of Norway."
+  },
+  "抽取位置": 3154,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:per oddvar johansen|a citizen of",
+  "_version": 52,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12937
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Edwin van der Sar position",
+  "等式": "Edwin van der Sar plays the position of goalkeeper",
+  "关系": "position",
+  "quote": {
+   "原文": "Edwin van der Sar plays the position of goalkeeper.",
+   "归一化": "Edwin van der Sar plays the position of goalkeeper."
+  },
+  "抽取位置": 3202,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:edwin van der sar|plays the position of",
+  "_version": 53,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16482
+ },
+ {
+  "table": "facts",
+  "左值指标名": "John Boswell religion",
+  "等式": "John Boswell is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "John Boswell is affiliated with the religion of Catholic Church.",
+   "归一化": "John Boswell is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 3258,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:john boswell|affiliated with",
+  "_version": 54,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17765
+ },
+ {
+  "table": "facts",
+  "左值指标名": "cy language",
+  "等式": "cy speaks the language of English",
+  "关系": "original language",
+  "quote": {
+   "原文": "cy speaks the language of English.",
+   "归一化": "cy speaks the language of English"
+  },
+  "抽取位置": 3335,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:cy|speaks the language of",
+  "_version": 55,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Henrik Ibsen citizenship",
+  "等式": "Henrik Ibsen is a citizen of Norway",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Henrik Ibsen is a citizen of Norway.",
+   "归一化": "Henrik Ibsen is a citizen of Norway"
+  },
+  "抽取位置": 3374,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:henrik ibsen|a citizen of",
+  "_version": 56,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5494
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Budapest continent",
+  "等式": "Budapest is located in the continent of Europe",
+  "关系": "continent",
+  "quote": {
+   "原文": "Budapest is located in the continent of Europe.",
+   "归一化": "Budapest is located in the continent of Europe"
+  },
+  "抽取位置": 3415,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:budapest|located in",
+  "_version": 57,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Frederick William MacMonnies citizenship",
+  "等式": "Frederick William MacMonnies is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Frederick William MacMonnies is a citizen of United States of America.",
+   "归一化": "Frederick William MacMonnies is a citizen of United States of America"
+  },
+  "抽取位置": 3467,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:frederick william macmonnies|a citizen of",
+  "_version": 58,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5792
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Sōtō founder",
+  "等式": "Sōtō was founded by Dōgen",
+  "关系": "founder",
+  "quote": {
+   "原文": "Sōtō was founded by Dōgen.",
+   "归一化": "Sōtō was founded by Dōgen"
+  },
+  "抽取位置": 3542,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:sōtō|founded by",
+  "_version": 59,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Ford Explorer manufacturer",
+  "等式": "The company that produced Ford Explorer is Ford Motor Company",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced Ford Explorer is Ford Motor Company.",
+   "归一化": "The company that produced Ford Explorer is Ford Motor Company"
+  },
+  "抽取位置": 3573,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced ford explorer",
+  "_version": 60,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2513
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Greg Osby genre",
+  "等式": "The type of music that Greg Osby plays is jazz",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Greg Osby plays is jazz.",
+   "归一化": "The type of music that Greg Osby plays is jazz"
+  },
+  "抽取位置": 3640,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that greg osby",
+  "_version": 61,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2109
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Beatrix of the Netherlands citizenship",
+  "等式": "Beatrix of the Netherlands is a citizen of Kingdom of the Netherlands",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Beatrix of the Netherlands is a citizen of Kingdom of the Netherlands.",
+   "归一化": "Beatrix of the Netherlands is a citizen of Kingdom of the Netherlands"
+  },
+  "抽取位置": 3692,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:beatrix of the netherlands|a citizen of",
+  "_version": 62,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Cahiers du cinéma headquarters location",
+  "等式": "The headquarters of Cahiers du cinéma is located in the city of Paris",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Cahiers du cinéma is located in the city of Paris.",
+   "归一化": "The headquarters of Cahiers du cinéma is located in the city of Paris"
+  },
+  "抽取位置": 3767,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of cahiers du cinéma|located in",
+  "_version": 63,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14533
+ },
+ {
+  "table": "facts",
+  "左值指标名": "James Watt employer",
+  "等式": "James Watt is employed by University of Glasgow",
+  "关系": "employer",
+  "quote": {
+   "原文": "James Watt is employed by University of Glasgow.",
+   "归一化": "James Watt is employed by University of Glasgow"
+  },
+  "抽取位置": 3842,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:james watt|employed by",
+  "_version": 64,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14727
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Elisabeth of Bavaria, Queen of Belgium citizenship",
+  "等式": "Elisabeth of Bavaria, Queen of Belgium is a citizen of Belgium",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Elisabeth of Bavaria, Queen of Belgium is a citizen of Belgium.",
+   "归一化": "Elisabeth of Bavaria, Queen of Belgium is a citizen of Belgium"
+  },
+  "抽取位置": 3895,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:elisabeth of bavaria, queen of belgium|a citizen of",
+  "_version": 65,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1197
+ },
+ {
+  "table": "facts",
+  "左值指标名": "S.S. Chieti Calcio sport",
+  "等式": "S.S. Chieti Calcio is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "S.S. Chieti Calcio is associated with the sport of association football.",
+   "归一化": "S.S. Chieti Calcio is associated with the sport of association football"
+  },
+  "抽取位置": 3963,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:s.s. chieti calcio|associated with",
+  "_version": 66,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Beatrix of the Netherlands field of work",
+  "等式": "Beatrix of the Netherlands works in the field of monarch",
+  "关系": "field of work",
+  "quote": {
+   "原文": "Beatrix of the Netherlands works in the field of monarch.",
+   "归一化": "Beatrix of the Netherlands works in the field of monarch"
+  },
+  "抽取位置": 4040,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:beatrix of the netherlands|works in",
+  "_version": 67,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15457
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Arthur Schnitzler education",
+  "等式": "The univeristy where Arthur Schnitzler was educated is University of Vienna",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Arthur Schnitzler was educated is University of Vienna.",
+   "归一化": "The univeristy where Arthur Schnitzler was educated is University of Vienna"
+  },
+  "抽取位置": 4102,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where arthur schnitzler",
+  "_version": 68,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15286
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Volvo P1800 manufacturer",
+  "等式": "The company that produced Volvo P1800 is Volvo Cars",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced Volvo P1800 is Volvo Cars.",
+   "归一化": "The company that produced Volvo P1800 is Volvo Cars"
+  },
+  "抽取位置": 4183,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced volvo p1800",
+  "_version": 69,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5481
+ },
+ {
+  "table": "facts",
+  "左值指标名": "New England Patriots head coach",
+  "等式": "The head coach of New England Patriots is Bill Belichick",
+  "关系": "head coach",
+  "quote": {
+   "原文": "The head coach of New England Patriots is Bill Belichick.",
+   "归一化": "The head coach of New England Patriots is Bill Belichick"
+  },
+  "抽取位置": 4240,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the head coach of new england patriots",
+  "_version": 70,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12319
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Peyton Place country of origin",
+  "等式": "Peyton Place was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "Peyton Place was created in the country of United States of America.",
+   "归一化": "Peyton Place was created in the country of United States of America"
+  },
+  "抽取位置": 4302,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:peyton place|created in",
+  "_version": 71,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11097
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Alfredo Jaar education",
+  "等式": "The univeristy where Alfredo Jaar was educated is University of Chile",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Alfredo Jaar was educated is University of Chile.",
+   "归一化": "The univeristy where Alfredo Jaar was educated is University of Chile"
+  },
+  "抽取位置": 4375,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where alfredo jaar",
+  "_version": 72,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12305
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Victoria Derbyshire citizenship",
+  "等式": "Victoria Derbyshire is a citizen of United Kingdom",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Victoria Derbyshire is a citizen of United Kingdom.",
+   "归一化": "Victoria Derbyshire is a citizen of United Kingdom"
+  },
+  "抽取位置": 4450,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:victoria derbyshire|a citizen of",
+  "_version": 73,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12792
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nicholas Ray spouse",
+  "等式": "Nicholas Ray is married to Gl",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Nicholas Ray is married to Gl",
+   "归一化": "Nicholas Ray is married to Gl"
+  },
+  "抽取位置": 4506,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nicholas ray|married to",
+  "_version": 74,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Jämsä official language",
+  "等式": "The official language of Jämsä is Finnish",
+  "关系": "official language",
+  "quote": {
+   "原文": "The official language of Jämsä is Finnish.",
+   "归一化": "The official language of Jämsä is Finnish"
+  },
+  "抽取位置": 4553,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the official language of jämsä",
+  "_version": 75,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17989
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Derek Shepherd spouse",
+  "等式": "Derek Shepherd is married to Meredith Grey",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Derek Shepherd is married to Meredith Grey.",
+   "归一化": "Derek Shepherd is married to Meredith Grey"
+  },
+  "抽取位置": 4600,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:derek shepherd|married to",
+  "_version": 76,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16106
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Martin of Braga religion",
+  "等式": "Martin of Braga is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Martin of Braga is affiliated with the religion of Catholic Church.",
+   "归一化": "Martin of Braga is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 4648,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:martin of braga|affiliated with",
+  "_version": 77,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17851
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Kitty Wells genre",
+  "等式": "The type of music that Kitty Wells plays is country music",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Kitty Wells plays is country music.",
+   "归一化": "The type of music that Kitty Wells plays is country music"
+  },
+  "抽取位置": 4720,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that kitty wells",
+  "_version": 78,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Mario Lopez religion",
+  "等式": "Mario Lopez is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Mario Lopez is affiliated with the religion of Catholic Church.",
+   "归一化": "Mario Lopez is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 4783,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:mario lopez|affiliated with",
+  "_version": 79,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13938
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Brown Eyed Girl performer",
+  "等式": "Brown Eyed Girl was performed by Van Morrison",
+  "关系": "performer",
+  "quote": {
+   "原文": "Brown Eyed Girl was performed by Van Morrison.",
+   "归一化": "Brown Eyed Girl was performed by Van Morrison"
+  },
+  "抽取位置": 4851,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:brown eyed girl|performed by",
+  "_version": 80,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5025
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Mayor of London",
+  "等式": "The Mayor of London is Sadiq Khan",
+  "关系": "position",
+  "quote": {
+   "原文": "The Mayor of London is Sadiq Khan.",
+   "归一化": "The Mayor of London is Sadiq Khan"
+  },
+  "抽取位置": 4902,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the mayor of london",
+  "_version": 81,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3036
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Indiana University Bloomington headquarters location",
+  "等式": "The headquarters of Indiana University Bloomington is located in the city of Bloomington",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Indiana University Bloomington is located in the city of Bloomington.",
+   "归一化": "The headquarters of Indiana University Bloomington is located in the city of Bloomington"
+  },
+  "抽取位置": 4941,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of indiana university bloomington|located in",
+  "_version": 82,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12849
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Mylène Farmer official language",
+  "等式": "Mylène Farmer speaks the language of French",
+  "关系": "official language",
+  "quote": {
+   "原文": "Mylène Farmer speaks the language of French.",
+   "归一化": "Mylène Farmer speaks the language of French"
+  },
+  "抽取位置": 5035,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:mylène farmer|speaks the language of",
+  "_version": 83,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Philips chief executive officer",
+  "等式": "The chief executive officer of Philips is Frans van Houten",
+  "关系": "chief executive officer",
+  "quote": {
+   "原文": "The chief executive officer of Philips is Frans van Houten.",
+   "归一化": "The chief executive officer of Philips is Frans van Houten"
+  },
+  "抽取位置": 5084,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the chief executive officer of philips",
+  "_version": 84,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9196
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Judd Apatow spouse",
+  "等式": "Judd Apatow is married to Leslie Mann",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Judd Apatow is married to Leslie Mann.",
+   "归一化": "Judd Apatow is married to Leslie Mann"
+  },
+  "抽取位置": 5148,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:judd apatow|married to",
+  "_version": 85,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 865
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Duquesne University religion",
+  "等式": "Duquesne University is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Duquesne University is affiliated with the religion of Catholic Church.",
+   "归一化": "Duquesne University is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 5191,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:duquesne university|affiliated with",
+  "_version": 86,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17111
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Malaysia capital",
+  "等式": "The capital of Malaysia is Kuala Lumpur",
+  "关系": "capital",
+  "quote": {
+   "原文": "The capital of Malaysia is Kuala Lumpur.",
+   "归一化": "The capital of Malaysia is Kuala Lumpur"
+  },
+  "抽取位置": 5267,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the capital of malaysia",
+  "_version": 87,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13253
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Barnaby Rudge author",
+  "等式": "The author of Barnaby Rudge is Charles Dickens",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Barnaby Rudge is Charles Dickens.",
+   "归一化": "The author of Barnaby Rudge is Charles Dickens"
+  },
+  "抽取位置": 5312,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of barnaby rudge",
+  "_version": 88,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6087
+ },
+ {
+  "table": "facts",
+  "左值指标名": "John Francis Dodge citizenship",
+  "等式": "John Francis Dodge is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "John Francis Dodge is a citizen of United States of America.",
+   "归一化": "John Francis Dodge is a citizen of United States of America"
+  },
+  "抽取位置": 5364,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:john francis dodge|a citizen of",
+  "_version": 89,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 414
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Polymoog manufacturer",
+  "等式": "The company that produced Polymoog is Moog Music",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced Polymoog is Moog Music.",
+   "归一化": "The company that produced Polymoog is Moog Music"
+  },
+  "抽取位置": 5429,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced polymoog",
+  "_version": 90,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Xavi position",
+  "等式": "Xavi plays the position of midfielder",
+  "关系": "position",
+  "quote": {
+   "原文": "Xavi plays the position of midfielder.",
+   "归一化": "Xavi plays the position of midfielder"
+  },
+  "抽取位置": 5483,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:xavi|plays the position of",
+  "_version": 91,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8496
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Weizmann Institute of Science founder",
+  "等式": "Weizmann Institute of Science was founded by Chaim Weizmann",
+  "关系": "founder",
+  "quote": {
+   "原文": "Weizmann Institute of Science was founded by Chaim Weizmann.",
+   "归一化": "Weizmann Institute of Science was founded by Chaim Weizmann"
+  },
+  "抽取位置": 5526,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:weizmann institute of science|founded by",
+  "_version": 92,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3672
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Jim McElwain position",
+  "等式": "Jim McElwain plays the position of quarterback",
+  "关系": "position",
+  "quote": {
+   "原文": "Jim McElwain plays the position of quarterback.",
+   "归一化": "Jim McElwain plays the position of quarterback"
+  },
+  "抽取位置": 5591,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:jim mcelwain|plays the position of",
+  "_version": 93,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6626
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Saint Petersburg founder",
+  "等式": "Saint Petersburg was founded by Peter the Great",
+  "关系": "founder",
+  "quote": {
+   "原文": "Saint Petersburg was founded by Peter the Great.",
+   "归一化": "Saint Petersburg was founded by Peter the Great"
+  },
+  "抽取位置": 5643,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:saint petersburg|founded by",
+  "_version": 94,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bernard Cornwell citizenship",
+  "等式": "Bernard Cornwell is a citizen of United",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Bernard Cornwell is a citizen of United",
+   "归一化": "Bernard Cornwell is a citizen of United"
+  },
+  "抽取位置": 5696,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:bernard cornwell|a citizen of",
+  "_version": 95,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Joel Madden citizenship",
+  "等式": "Joel Madden is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Joel Madden is a citizen of United States of America",
+   "归一化": "Joel Madden is a citizen of United States of America"
+  },
+  "抽取位置": 5749,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:joel madden|a citizen of",
+  "_version": 96,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Coretta Scott King official language",
+  "等式": "Coretta Scott King speaks the language of English",
+  "关系": "official language",
+  "quote": {
+   "原文": "Coretta Scott King speaks the language of English",
+   "归一化": "Coretta Scott King speaks the language of English"
+  },
+  "抽取位置": 5807,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:coretta scott king|speaks the language of",
+  "_version": 97,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nicole Richie spouse",
+  "等式": "Nicole Richie is married to Joel Madden",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Nicole Richie is married to Joel Madden",
+   "归一化": "Nicole Richie is married to Joel Madden"
+  },
+  "抽取位置": 5862,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nicole richie|married to",
+  "_version": 98,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7088
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Eclogues author",
+  "等式": "The author of Eclogues is Virgil",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Eclogues is Virgil",
+   "归一化": "The author of Eclogues is Virgil"
+  },
+  "抽取位置": 5907,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of eclogues",
+  "_version": 99,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10242
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Kassie DePaiva citizenship",
+  "等式": "Kassie DePaiva is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Kassie DePaiva is a citizen of United States of America",
+   "归一化": "Kassie DePaiva is a citizen of United States of America"
+  },
+  "抽取位置": 5946,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:kassie depaiva|a citizen of",
+  "_version": 100,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4443
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Psmith creator",
+  "等式": "Psmith was created by P. G. Wodehouse",
+  "关系": "author",
+  "quote": {
+   "原文": "Psmith was created by P. G. Wodehouse",
+   "归一化": "Psmith was created by P. G. Wodehouse"
+  },
+  "抽取位置": 6008,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:psmith|created by",
+  "_version": 101,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3265
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bruno of Cologne citizenship",
+  "等式": "Bruno of Cologne is a citizen of Germany",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Bruno of Cologne is a citizen of Germany",
+   "归一化": "Bruno of Cologne is a citizen of Germany"
+  },
+  "抽取位置": 6052,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:bruno of cologne|a citizen of",
+  "_version": 102,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10475
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Satyajit Ray child",
+  "等式": "Satyajit Ray's child is Sandip Ray",
+  "关系": "child",
+  "quote": {
+   "原文": "Satyajit Ray's child is Sandip Ray",
+   "归一化": "Satyajit Ray's child is Sandip Ray"
+  },
+  "抽取位置": 6099,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:satyajit ray's child",
+  "_version": 103,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3500
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bing Maps developer",
+  "等式": "Bing Maps was developed by Microsoft",
+  "关系": "developer",
+  "quote": {
+   "原文": "Bing Maps was developed by Microsoft",
+   "归一化": "Bing Maps was developed by Microsoft"
+  },
+  "抽取位置": 6140,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:bing maps|developed by",
+  "_version": 104,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15102
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Armani founder",
+  "等式": "Armani was founded by Giorgio Armani",
+  "关系": "founder",
+  "quote": {
+   "原文": "Armani was founded by Giorgio Armani",
+   "归一化": "Armani was founded by Giorgio Armani"
+  },
+  "抽取位置": 6183,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:armani|founded by",
+  "_version": 105,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10115
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Shōbōgenzō author",
+  "等式": "The author of Shōbōgenzō is Dōgen",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Shōbōgenzō is Dōgen",
+   "归一化": "The author of Shōbōgenzō is Dōgen"
+  },
+  "抽取位置": 6226,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of shōbōgenzō",
+  "_version": 106,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8565
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nick Knight birthplace",
+  "等式": "Nick Knight was born in the city of London",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Nick Knight was born in the city of London",
+   "归一化": "Nick Knight was born in the city of London"
+  },
+  "抽取位置": 6266,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nick knight|born in",
+  "_version": 107,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12775
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Società Italiana Ernesto Breda founder",
+  "等式": "Società Italiana Ernesto Breda was founded by Ernesto Breda",
+  "关系": "founder",
+  "quote": {
+   "原文": "Società Italiana Ernesto Breda was founded by Ernesto Breda",
+   "归一化": "Società Italiana Ernesto Breda was founded by Ernesto Breda"
+  },
+  "抽取位置": 6315,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:società italiana ernesto breda|founded by",
+  "_version": 108,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9128
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Philip Hammond religion",
+  "等式": "Philip Hammond is affiliated with the religion of Anglicanism",
+  "关系": "religion",
+  "quote": {
+   "原文": "Philip Hammond is affiliated with the religion of Anglicanism",
+   "归一化": "Philip Hammond is affiliated with the religion of Anglicanism"
+  },
+  "抽取位置": 6381,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:philip hammond|affiliated with",
+  "_version": 109,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7793
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Mayor of San Diego",
+  "等式": "The Mayor of San Diego is Kevin Faulconer",
+  "关系": "head of government",
+  "quote": {
+   "原文": "The Mayor of San Diego is Kevin Faulconer",
+   "归一化": "The Mayor of San Diego is Kevin Faulconer"
+  },
+  "抽取位置": 6449,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the mayor of san diego",
+  "_version": 110,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4864
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Whitney Houston official language",
+  "等式": "Whitney Houston speaks the language of English",
+  "关系": "official language",
+  "quote": {
+   "原文": "Whitney Houston speaks the language of English",
+   "归一化": "Whitney Houston speaks the language of English"
+  },
+  "抽取位置": 6497,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:whitney houston|speaks the language of",
+  "_version": 111,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3634
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Mummy Returns country of origin",
+  "等式": "The Mummy Returns was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "The Mummy Returns was created in the country of United States of America",
+   "归一化": "The Mummy Returns was created in the country of United States of America"
+  },
+  "抽取位置": 6550,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the mummy returns|created in",
+  "_version": 112,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1898
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Challenge country of origin",
+  "等式": "The Challenge was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "The Challenge was created in the country of United States of America",
+   "归一化": "The Challenge was created in the country of United States of America"
+  },
+  "抽取位置": 6629,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the challenge|created in",
+  "_version": 113,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7245
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Isaac Asimov birthplace",
+  "等式": "Isaac Asimov was born in the city of Petrovichi",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Isaac Asimov was born in the city of Petrovichi",
+   "归一化": "Isaac Asimov was born in the city of Petrovichi"
+  },
+  "抽取位置": 6704,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:isaac asimov|born in",
+  "_version": 114,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "U.S. Marshals country of origin",
+  "等式": "U.S. Marshals was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "U.S. Marshals was created in the country of United States of America",
+   "归一化": "U.S. Marshals was created in the country of United States of America"
+  },
+  "抽取位置": 6758,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:u.s. marshals|created in",
+  "_version": 115,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6612
+ },
+ {
+  "table": "facts",
+  "左值指标名": "SMAP country of origin",
+  "等式": "SMAP was created in the country of Japan",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "SMAP was created in the country of Japan",
+   "归一化": "SMAP was created in the country of Japan"
+  },
+  "抽取位置": 6833,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:smap|created in",
+  "_version": 116,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10844
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Guy Verhofstadt position",
+  "等式": "Guy Verhofstadt is the government of Belgium",
+  "关系": "position",
+  "quote": {
+   "原文": "nment government is Guy Verhofstadt.",
+   "归一化": "nment government is Guy Verhofstadt."
+  },
+  "抽取位置": 6935,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:guy verhofstadt|the government of",
+  "_version": 117,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Konkona Sen Sharma citizenship",
+  "等式": "Konkona Sen Sharma is a citizen of India",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Konkona Sen Sharma is a citizen of India.",
+   "归一化": "Konkona Sen Sharma is a citizen of India."
+  },
+  "抽取位置": 6977,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:konkona sen sharma|a citizen of",
+  "_version": 118,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7534
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Oscar II of Sweden education",
+  "等式": "The university where Oscar II of Sweden was educated is Uppsala University",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Oscar II of Sweden was educated is Uppsala University.",
+   "归一化": "The univeristy where Oscar II of Sweden was educated is Uppsala University."
+  },
+  "抽取位置": 7024,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the university where oscar ii of sweden",
+  "_version": 119,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Luís de Camões place of death",
+  "等式": "Luís de Camões died in the city of Lisbon",
+  "关系": "place of death",
+  "quote": {
+   "原文": "Luís de Camões died in the city of Lisbon.",
+   "归一化": "Luís de Camões died in the city of Lisbon."
+  },
+  "抽取位置": 7105,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:luís de camões|died in",
+  "_version": 120,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bette Davis employer",
+  "等式": "Bette Davis is employed by Warner Bros.",
+  "关系": "employer",
+  "quote": {
+   "原文": "Bette Davis is employed by Warner Bros..",
+   "归一化": "Bette Davis is employed by Warner Bros.."
+  },
+  "抽取位置": 7153,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:bette davis|employed by",
+  "_version": 121,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7256
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Innocent XII religion",
+  "等式": "Innocent XII is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Innocent XII is affiliated with the religion of Catholic Church.",
+   "归一化": "Innocent XII is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 7199,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:innocent xii|affiliated with",
+  "_version": 122,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11296
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Connie Mack place of death",
+  "等式": "Connie Mack died in the city of Philadelphia",
+  "关系": "place of death",
+  "quote": {
+   "原文": "Connie Mack died in the city of Philadelphia.",
+   "归一化": "Connie Mack died in the city of Philadelphia"
+  },
+  "抽取位置": 7269,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:connie mack|died in",
+  "_version": 123,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Cornell University headquarters location",
+  "等式": "The headquarters of Cornell University is located in the city of Ithaca",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Cornell University is located in the city of Ithaca.",
+   "归一化": "The headquarters of Cornell University is located in the city of Ithaca"
+  },
+  "抽取位置": 7320,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of cornell university|located in",
+  "_version": 124,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16522
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Battleship Potemkin creator",
+  "等式": "Battleship Potemkin was created by Sergei Eisenstein",
+  "关系": "director",
+  "quote": {
+   "原文": "Battleship Potemkin was created by Sergei Eisenstein.",
+   "归一化": "Battleship Potemkin was created by Sergei Eisenstein"
+  },
+  "抽取位置": 7398,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:battleship potemkin|created by",
+  "_version": 125,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13870
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Ugly Betty original broadcaster",
+  "等式": "The origianl broadcaster of Ugly Betty is American Broadcasting Company",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of Ugly Betty is American Broadcasting Company.",
+   "归一化": "The origianl broadcaster of Ugly Betty is American Broadcasting Company"
+  },
+  "抽取位置": 7457,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of ugly betty",
+  "_version": 126,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10461
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Archie Bunker's Place creator",
+  "等式": "Archie Bunker's Place was created by Norman Lear",
+  "关系": "producer",
+  "quote": {
+   "原文": "Archie Bunker's Place was created by Norman Lear.",
+   "归一化": "Archie Bunker's Place was created by Norman Lear"
+  },
+  "抽取位置": 7535,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:archie bunker's place|created by",
+  "_version": 127,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Ramires position",
+  "等式": "Ramires plays the position of midfielder",
+  "关系": "position",
+  "quote": {
+   "原文": "Ramires plays the position of midfielder.",
+   "归一化": "Ramires plays the position of midfielder"
+  },
+  "抽取位置": 7590,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:ramires|plays the position of",
+  "_version": 128,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8776
+ },
+ {
+  "table": "facts",
+  "左值指标名": "André Leon Talley employer",
+  "等式": "André Leon Talley is employed by Vogue",
+  "关系": "employer",
+  "quote": {
+   "原文": "André Leon Talley is employed by Vogue.",
+   "归一化": "André Leon Talley is employed by Vogue"
+  },
+  "抽取位置": 7637,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:andré leon talley|employed by",
+  "_version": 129,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Ernst Cassirer education",
+  "等式": "The univeristy where Ernst Cassirer was educated is Humboldt University of Berlin",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Ernst Cassirer was educated is Humboldt University of Berlin.",
+   "归一化": "The univeristy where Ernst Cassirer was educated is Humboldt University of Berlin"
+  },
+  "抽取位置": 7682,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where ernst cassirer",
+  "_version": 130,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 964
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hakeem Olajuwon position",
+  "等式": "Hakeem Olajuwon plays the position of center",
+  "关系": "position",
+  "quote": {
+   "原文": "Hakeem Olajuwon plays the position of center.",
+   "归一化": "Hakeem Olajuwon plays the position of center"
+  },
+  "抽取位置": 7770,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hakeem olajuwon|plays the position of",
+  "_version": 131,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Modern Painters author",
+  "等式": "The author of Modern Painters is John Ruskin",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Modern Painters is John Ruskin.",
+   "归一化": "The author of Modern Painters is John Ruskin"
+  },
+  "抽取位置": 7821,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of modern painters",
+  "_version": 132,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3383
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Julius Caesar Scaliger religion",
+  "等式": "Julius Caesar Scaliger is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Julius Caesar Scaliger is affiliated with the religion of Catholic Church.",
+   "归一化": "Julius Caesar Scaliger is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 7872,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:julius caesar scaliger|affiliated with",
+  "_version": 133,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5414
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hart of Dixie original broadcaster",
+  "等式": "The origianl broadcaster of Hart of Dixie is The CW",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of Hart of Dixie is The CW.",
+   "归一化": "The origianl broadcaster of Hart of Dixie is The CW"
+  },
+  "抽取位置": 7952,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of hart of dixie",
+  "_version": 134,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Charilaos Trikoupis citizenship",
+  "等式": "Charilaos Trikoupis is a citizen of Greece",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Charilaos Trikoupis is a citizen of Greece.",
+   "归一化": "Charilaos Trikoupis is a citizen of Greece"
+  },
+  "抽取位置": 8010,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:charilaos trikoupis|a citizen of",
+  "_version": 135,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 583
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Mickey Mouse Clubhouse creator",
+  "等式": "Mickey Mouse Clubhouse was created by The Walt Disney Company",
+  "关系": "developer",
+  "quote": {
+   "原文": "Mickey Mouse Clubhouse was created by The Walt Disney Company.",
+   "归一化": "Mickey Mouse Clubhouse was created by The Walt Disney Company"
+  },
+  "抽取位置": 8059,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:mickey mouse clubhouse|created by",
+  "_version": 136,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 417
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Clement XIV religion",
+  "等式": "Clement XIV is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Clement XIV is affiliated with the religion of Catholic Church.",
+   "归一化": "Clement XIV is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 8127,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:clement xiv|affiliated with",
+  "_version": 137,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7799
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Jack Benny Program original broadcaster",
+  "等式": "The origianl broadcaster of The Jack Benny Program is CBS",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of The Jack Benny Program is CBS.",
+   "归一化": "The origianl broadcaster of The Jack Benny Program is CBS"
+  },
+  "抽取位置": 8196,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of the jack benny program",
+  "_version": 138,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Carl Lumbly citizenship",
+  "等式": "Carl Lumbly is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Carl Lumbly is a citizen of United States of America.",
+   "归一化": "Carl Lumbly is a citizen of United States of America"
+  },
+  "抽取位置": 8260,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:carl lumbly|a citizen of",
+  "_version": 139,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9029
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Aam Aadmi Party founder",
+  "等式": "Aam Aadmi Party was founded by Arvind Kejriwal",
+  "关系": "founder",
+  "quote": {
+   "原文": "Aam Aadmi Party was founded by Arvind Kejriwal.",
+   "归一化": "Aam Aadmi Party was founded by Arvind Kejriwal"
+  },
+  "抽取位置": 8319,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:aam aadmi party|founded by",
+  "_version": 140,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5090
+ },
+ {
+  "table": "facts",
+  "左值指标名": "founded by",
+  "等式": "ty was founded by Rabindranath Tagore",
+  "关系": "founder",
+  "quote": {
+   "原文": "ty was founded by Rabindranath Tagore.",
+   "归一化": "ty was founded by Rabindranath Tagore."
+  },
+  "抽取位置": 8394,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:ty|founded by",
+  "_version": 141,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "savate country of origin",
+  "等式": "savate was created in the country of France",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "savate was created in the country of France.",
+   "归一化": "savate was created in the country of France."
+  },
+  "抽取位置": 8438,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:savate|created in",
+  "_version": 142,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1416
+ },
+ {
+  "table": "facts",
+  "左值指标名": "alternative hip hop country of origin",
+  "等式": "alternative hip hop was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "alternative hip hop was created in the country of United States of America.",
+   "归一化": "alternative hip hop was created in the country of United States of America."
+  },
+  "抽取位置": 8488,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:alternative hip hop|created in",
+  "_version": 143,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2206
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Scooter Braun birthplace",
+  "等式": "Scooter Braun was born in the city of New York City",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Scooter Braun was born in the city of New York City.",
+   "归一化": "Scooter Braun was born in the city of New York City."
+  },
+  "抽取位置": 8569,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:scooter braun|born in",
+  "_version": 144,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2374
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Pat Fitzgerald citizenship",
+  "等式": "Pat Fitzgerald is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Pat Fitzgerald is a citizen of United States of America.",
+   "归一化": "Pat Fitzgerald is a citizen of United States of America."
+  },
+  "抽取位置": 8627,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:pat fitzgerald|a citizen of",
+  "_version": 145,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12638
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Chris Wilder sport",
+  "等式": "Chris Wilder is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "Chris Wilder is associated with the sport of association football.",
+   "归一化": "Chris Wilder is associated with the sport of association football."
+  },
+  "抽取位置": 8689,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:chris wilder|associated with",
+  "_version": 146,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15652
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Daft Punk country of origin",
+  "等式": "Daft Punk was created in the country of France",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "Daft Punk was created in the country of France.",
+   "归一化": "Daft Punk was created in the country of France."
+  },
+  "抽取位置": 8761,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:daft punk|created in",
+  "_version": 147,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 860
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Whitney Houston spouse",
+  "等式": "Whitney Houston is married to Bobby Brown",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Whitney Houston is married to Bobby Brown.",
+   "归一化": "Whitney Houston is married to Bobby Brown."
+  },
+  "抽取位置": 8814,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:whitney houston|married to",
+  "_version": 148,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15545
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Benny Carter citizenship",
+  "等式": "Benny Carter is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Benny Carter is a citizen of United States of America.",
+   "归一化": "Benny Carter is a citizen of United States of America."
+  },
+  "抽取位置": 8862,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:benny carter|a citizen of",
+  "_version": 149,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 18065
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Back to Black performer",
+  "等式": "Back to Black was performed by Amy Winehouse",
+  "关系": "performer",
+  "quote": {
+   "原文": "Back to Black was performed by Amy Winehouse.",
+   "归一化": "Back to Black was performed by Amy Winehouse."
+  },
+  "抽取位置": 8922,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:back to black|performed by",
+  "_version": 150,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15712
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Curly Lambeau birthplace",
+  "等式": "Curly Lambeau was born in the city of Green Bay",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Curly Lambeau was born in the city of Green Bay.",
+   "归一化": "Curly Lambeau was born in the city of Green Bay."
+  },
+  "抽取位置": 8973,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:curly lambeau|born in",
+  "_version": 151,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Christopher Buckley citizenship",
+  "等式": "Christopher Buckley is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Christopher Buckley is a citizen of United States of America.",
+   "归一化": "Christopher Buckley is a citizen of United States of America."
+  },
+  "抽取位置": 9027,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:christopher buckley|a citizen of",
+  "_version": 152,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12458
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Pepe Reina sport",
+  "等式": "Pepe Reina is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "Pepe Reina is associated with the sport of association football.",
+   "归一化": "Pepe Reina is associated with the sport of association football."
+  },
+  "抽取位置": 9094,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:pepe reina|associated with",
+  "_version": 153,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Sean Dyche sport",
+  "等式": "Sean Dyche is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "Sean Dyche is associated with the sport of association football.",
+   "归一化": "Sean Dyche is associated with the sport of association football."
+  },
+  "抽取位置": 9164,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:sean dyche|associated with",
+  "_version": 154,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16790
+ },
+ {
+  "table": "facts",
+  "左值指标名": "John E. Sununu religion",
+  "等式": "John E. Sununu is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "John E. Sununu is affiliated with the religion of Catholic Church.",
+   "归一化": "John E. Sununu is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 9234,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:john e. sununu|affiliated with",
+  "_version": 155,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1836
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Lenin's Testament author",
+  "等式": "The author of Lenin's Testament is Vladimir Lenin",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Lenin's Testament is Vladimir Lenin.",
+   "归一化": "The author of Lenin's Testament is Vladimir Lenin."
+  },
+  "抽取位置": 9306,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of lenin's testament",
+  "_version": 156,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11228
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Lance Berkman position",
+  "等式": "Lance Berkman plays the position of first baseman",
+  "关系": "position",
+  "quote": {
+   "原文": "Lance Berkman plays the position of first baseman.",
+   "归一化": "Lance Berkman plays the position of first baseman."
+  },
+  "抽取位置": 9362,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:lance berkman|plays the position of",
+  "_version": 157,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10728
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Goodnight Moon author",
+  "等式": "The author of Goodnight Moon is Margaret Wise Brown",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Goodnight Moon is Margaret Wise Brown.",
+   "归一化": "The author of Goodnight Moon is Margaret Wise Brown."
+  },
+  "抽取位置": 9418,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of goodnight moon",
+  "_version": 158,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10182
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Chris Chambliss sport",
+  "等式": "Chris Chambliss is associated with the sport of baseball",
+  "关系": "sport",
+  "quote": {
+   "原文": "Chris Chambliss is associated with the sport of baseball.",
+   "归一化": "Chris Chambliss is associated with the sport of baseball."
+  },
+  "抽取位置": 9476,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:chris chambliss|associated with",
+  "_version": 159,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16632
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Stanley Featherstonehaugh Ukridge creator",
+  "等式": "Stanley Featherstonehaugh Ukridge was created by P. G.",
+  "关系": "author",
+  "quote": {
+   "原文": "Stanley Featherstonehaugh Ukridge was created by P. G.",
+   "归一化": "Stanley Featherstonehaugh Ukridge was created by P. G."
+  },
+  "抽取位置": 9539,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:stanley featherstonehaugh ukridge|created by",
+  "_version": 160,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6398
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Royal College of Music headquarters location",
+  "等式": "The headquarters of Royal College of Music is located in the city of London",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Royal College of Music is located in the city of London.",
+   "归一化": "The headquarters of Royal College of Music is located in the city of London."
+  },
+  "抽取位置": 9610,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of royal college of music|located in",
+  "_version": 161,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9625
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Media Research Center founder",
+  "等式": "Media Research Center was founded by L. Brent Bozell III",
+  "关系": "founder",
+  "quote": {
+   "原文": "Media Research Center was founded by L. Brent Bozell III.",
+   "归一化": "Media Research Center was founded by L. Brent Bozell III."
+  },
+  "抽取位置": 9692,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:media research center|founded by",
+  "_version": 162,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17166
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Sandra Dee citizenship",
+  "等式": "Sandra Dee is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Sandra Dee is a citizen of United States of America.",
+   "归一化": "Sandra Dee is a citizen of United States of America."
+  },
+  "抽取位置": 9755,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:sandra dee|a citizen of",
+  "_version": 163,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1834
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Melodifestivalen 2012 country of origin",
+  "等式": "Melodifestivalen 2012 was created in the country of Sweden",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "Melodifestivalen 2012 was created in the country of Sweden.",
+   "归一化": "Melodifestivalen 2012 was created in the country of Sweden."
+  },
+  "抽取位置": 9813,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:melodifestivalen 2012|created in",
+  "_version": 164,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12806
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Daily Planet original language",
+  "等式": "Daily Planet was written in the language of English",
+  "关系": "original language",
+  "quote": {
+   "原文": "Daily Planet was written in the language of English.",
+   "归一化": "Daily Planet was written in the language of English."
+  },
+  "抽取位置": 9878,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:daily planet|written in",
+  "_version": 165,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8868
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Sense and Sensibility author",
+  "等式": "The author of Sense and Sensibility is Jane Austen",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Sense and Sensibility is Jane Austen.",
+   "归一化": "The author of Sense and Sensibility is Jane Austen."
+  },
+  "抽取位置": 9936,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of sense and sensibility",
+  "_version": 166,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4860
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Anthony Weiner spouse",
+  "等式": "Anthony Weiner is married to Huma Abedin",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Anthony Weiner is married to Huma Abedin.",
+   "归一化": "Anthony Weiner is married to Huma Abedin."
+  },
+  "抽取位置": 9993,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:anthony weiner|married to",
+  "_version": 167,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Leopold Figl citizenship",
+  "等式": "Leopold Figl is a citizen of Austria",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Leopold Figl is a citizen of Austria.",
+   "归一化": "Leopold Figl is a citizen of Austria."
+  },
+  "抽取位置": 10040,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:leopold figl|a citizen of",
+  "_version": 168,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11369
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Elizabeth II field of work",
+  "等式": "Elizabeth II works in the field of monarch",
+  "关系": "field of work",
+  "quote": {
+   "原文": "Elizabeth II works in the field of monarch.",
+   "归一化": "Elizabeth II works in the field of monarch."
+  },
+  "抽取位置": 10083,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:elizabeth ii|works in",
+  "_version": 169,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4488
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Jacques de Vitry religion",
+  "等式": "Jacques de Vitry is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Jacques de Vitry is affiliated with the religion of Catholic Church.",
+   "归一化": "Jacques de Vitry is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 10132,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:jacques de vitry|affiliated with",
+  "_version": 170,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15988
+ },
+ {
+  "table": "facts",
+  "左值指标名": "James Whitcomb Riley citizenship",
+  "等式": "James Whitcomb Riley is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "James Whitcomb Riley is a citizen of United States of America.",
+   "归一化": "James Whitcomb Riley is a citizen of United States of America."
+  },
+  "抽取位置": 10206,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:james whitcomb riley|a citizen of",
+  "_version": 171,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Will Schuester performer",
+  "等式": "Will Schuester was performed by Matthew Morrison",
+  "关系": "performer",
+  "quote": {
+   "原文": "Will Schuester was performed by Matthew Morrison.",
+   "归一化": "Will Schuester was performed by Matthew Morrison."
+  },
+  "抽取位置": 10274,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:will schuester|performed by",
+  "_version": 172,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2585
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Oz series author",
+  "等式": "The author of Oz series is L. Frank Baum",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Oz series is L. Frank Baum.",
+   "归一化": "The author of Oz series is L. Frank Baum."
+  },
+  "抽取位置": 10329,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of oz series",
+  "_version": 173,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Miranda Lambert spouse",
+  "等式": "Miranda Lambert is married to Blake Shelton",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Miranda Lambert is married to Blake Shelton.",
+   "归一化": "Miranda Lambert is married to Blake Shelton."
+  },
+  "抽取位置": 10376,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:miranda lambert|married to",
+  "_version": 174,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17984
+ },
+ {
+  "table": "facts",
+  "左值指标名": "8 Simple Rules original broadcaster",
+  "等式": "The origianl broadcaster of 8 Simple Rules is American Broadcasting Company",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of 8 Simple Rules is American Broadcasting Company.",
+   "归一化": "The origianl broadcaster of 8 Simple Rules is American Broadcasting Company."
+  },
+  "抽取位置": 10426,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of 8 simple rules",
+  "_version": 175,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1434
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Yoshihiro Togashi citizenship",
+  "等式": "Yoshihiro Togashi is a citizen of Japan",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Yoshihiro Togashi is a citizen of Japan.",
+   "归一化": "Yoshihiro Togashi is a citizen of Japan."
+  },
+  "抽取位置": 10508,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:yoshihiro togashi|a citizen of",
+  "_version": 176,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Canonical Group Limited headquarters location",
+  "等式": "The headquarters of Canonical Group Limited is located in the city of London",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Canonical Group Limited is located in the city of London.",
+   "归一化": "The headquarters of Canonical Group Limited is located in the city of London."
+  },
+  "抽取位置": 10554,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of canonical group limited|located in",
+  "_version": 177,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hitomi Shimatani citizenship",
+  "等式": "Hitomi Shimatani is a citizen of Japan",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Hitomi Shimatani is a citizen of Japan.",
+   "归一化": "Hitomi Shimatani is a citizen of Japan."
+  },
+  "抽取位置": 10637,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hitomi shimatani|a citizen of",
+  "_version": 178,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Isabella Stewart Gardner citizenship",
+  "等式": "Isabella Stewart Gardner is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Isabella Stewart Gardner is a citizen of United States of America.",
+   "归一化": "Isabella Stewart Gardner is a citizen of United States of America."
+  },
+  "抽取位置": 10682,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:isabella stewart gardner|a citizen of",
+  "_version": 179,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6160
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Robert Pattinson birthplace",
+  "等式": "Robert Pattinson was born in the city of",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Robert Pattinson was born in the city of",
+   "归一化": "Robert Pattinson was born in the city of"
+  },
+  "抽取位置": 10754,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:robert pattinson|born in",
+  "_version": 180,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tim Drake citizenship",
+  "等式": "Tim Drake is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Tim Drake is a citizen of United States of America",
+   "归一化": "Tim Drake is a citizen of United States of America"
+  },
+  "抽取位置": 10808,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:tim drake|a citizen of",
+  "_version": 181,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3474
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Lockheed Martin Space Systems headquarters location",
+  "等式": "The headquarters of Lockheed Martin Space Systems is located in the city of Denver",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Lockheed Martin Space Systems is located in the city of Denver",
+   "归一化": "The headquarters of Lockheed Martin Space Systems is located in the city of Denver"
+  },
+  "抽取位置": 10865,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of lockheed martin space systems|located in",
+  "_version": 182,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8720
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Newspeak author",
+  "等式": "Newspeak was created by George Orwell",
+  "关系": "author",
+  "quote": {
+   "原文": "Newspeak was created by George Orwell",
+   "归一化": "Newspeak was created by George Orwell"
+  },
+  "抽取位置": 10954,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:newspeak|created by",
+  "_version": 183,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2180
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Animorphs author",
+  "等式": "The author of Animorphs is K. A. Applegate",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Animorphs is K. A. Applegate",
+   "归一化": "The author of Animorphs is K. A. Applegate"
+  },
+  "抽取位置": 10998,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of animorphs",
+  "_version": 184,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8293
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Eli Manning position",
+  "等式": "Eli Manning plays the position of quarterback",
+  "关系": "position",
+  "quote": {
+   "原文": "Eli Manning plays the position of quarterback",
+   "归一化": "Eli Manning plays the position of quarterback"
+  },
+  "抽取位置": 11047,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:eli manning|plays the position of",
+  "_version": 185,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Emily Brontë religion",
+  "等式": "Emily Brontë is affiliated with the religion of Anglicanism",
+  "关系": "religion",
+  "quote": {
+   "原文": "Emily Brontë is affiliated with the religion of Anglicanism",
+   "归一化": "Emily Brontë is affiliated with the religion of Anglicanism"
+  },
+  "抽取位置": 11099,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:emily brontë|affiliated with",
+  "_version": 186,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8099
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Francesco Maria Brancaccio religion",
+  "等式": "Francesco Maria Brancaccio is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Francesco Maria Brancaccio is affiliated with the religion of Catholic Church",
+   "归一化": "Francesco Maria Brancaccio is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 11165,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:francesco maria brancaccio|affiliated with",
+  "_version": 187,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3937
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Brandon Vera citizenship",
+  "等式": "Brandon Vera is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Brandon Vera is a citizen of United States of America",
+   "归一化": "Brandon Vera is a citizen of United States of America"
+  },
+  "抽取位置": 11249,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:brandon vera|a citizen of",
+  "_version": 188,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16007
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Elisabeth of Valois religion",
+  "等式": "Elisabeth of Valois is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Elisabeth of Valois is affiliated with the religion of Catholic Church",
+   "归一化": "Elisabeth of Valois is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 11309,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:elisabeth of valois|affiliated with",
+  "_version": 189,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1520
+ },
+ {
+  "table": "facts",
+  "左值指标名": "SPARCstation manufacturer",
+  "等式": "The company that produced SPARCstation is Sun Microsystems",
+  "关系": "manufacturer",
+  "quote": {
+   "原文": "The company that produced SPARCstation is Sun Microsystems",
+   "归一化": "The company that produced SPARCstation is Sun Microsystems"
+  },
+  "抽取位置": 11386,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the company that produced sparcstation",
+  "_version": 190,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10710
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Charles Dana Gibson work location",
+  "等式": "Charles Dana Gibson worked in the city of New York City",
+  "关系": "work location",
+  "quote": {
+   "原文": "Charles Dana Gibson worked in the city of New York City",
+   "归一化": "Charles Dana Gibson worked in the city of New York City"
+  },
+  "抽取位置": 11451,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:charles dana gibson|worked in",
+  "_version": 191,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Michael Atherton sport",
+  "等式": "Michael Atherton is associated with the sport of cricket",
+  "关系": "sport",
+  "quote": {
+   "原文": "Michael Atherton is associated with the sport of cricket",
+   "归一化": "Michael Atherton is associated with the sport of cricket"
+  },
+  "抽取位置": 11513,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:michael atherton|associated with",
+  "_version": 192,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Thomas DiNapoli field of work",
+  "等式": "Thomas DiNapoli works in the field of politician",
+  "关系": "field of work",
+  "quote": {
+   "原文": "Thomas DiNapoli works in the field of politician",
+   "归一化": "Thomas DiNapoli works in the field of politician"
+  },
+  "抽取位置": 11576,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:thomas dinapoli|works in",
+  "_version": 193,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15471
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tim Berners-Lee citizenship",
+  "等式": "Tim Berners-Lee is a citizen of United Kingdom",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Tim Berners-Lee is a citizen of United Kingdom",
+   "归一化": "Tim Berners-Lee is a citizen of United Kingdom"
+  },
+  "抽取位置": 11631,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:tim berners-lee|a citizen of",
+  "_version": 194,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14547
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nir Barkat education",
+  "等式": "The univeristy where Nir Barkat was educated is Hebrew University of Jerusalem",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Nir Barkat was educated is Hebrew University of Jerusalem",
+   "归一化": "The univeristy where Nir Barkat was educated is Hebrew University of Jerusalem"
+  },
+  "抽取位置": 11684,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where nir barkat",
+  "_version": 195,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15012
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Jean Giraudoux original language",
+  "等式": "Jean Giraudoux speaks the language of French",
+  "关系": "original language",
+  "quote": {
+   "原文": "Jean Giraudoux speaks the language of French",
+   "归一化": "Jean Giraudoux speaks the language of French"
+  },
+  "抽取位置": 11769,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:jean giraudoux|speaks the language of",
+  "_version": 196,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hydatius religion",
+  "等式": "Hydatius is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Hydatius is affiliated with the religion of Catholic Church",
+   "归一化": "Hydatius is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 11820,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hydatius|affiliated with",
+  "_version": 197,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11276
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Elon Musk birthplace",
+  "等式": "Elon Musk was born in the city of Pretoria",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Elon Musk was born in the city of Pretoria",
+   "归一化": "Elon Musk was born in the city of Pretoria"
+  },
+  "抽取位置": 11886,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:elon musk|born in",
+  "_version": 198,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14765
+ },
+ {
+  "table": "facts",
+  "左值指标名": "FF Jaro sport",
+  "等式": "FF Jaro is associated with the sport of association footbal",
+  "关系": "sport",
+  "quote": {
+   "原文": "FF Jaro is associated with the sport of association footbal",
+   "归一化": "FF Jaro is associated with the sport of association footbal"
+  },
+  "抽取位置": 11935,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:ff jaro|associated with",
+  "_version": 199,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Catholic bishop religion",
+  "等式": "Catholic bishop is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Catholic bishop is affiliated with the religion of Catholic Church.",
+   "归一化": "Catholic bishop is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 12002,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:catholic bishop|affiliated with",
+  "_version": 200,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11412
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Robert Grosseteste religion",
+  "等式": "Robert Grosseteste is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Robert Grosseteste is affiliated with the religion of Catholic Church.",
+   "归一化": "Robert Grosseteste is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 12075,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:robert grosseteste|affiliated with",
+  "_version": 201,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Pickwick Papers author",
+  "等式": "The author of The Pickwick Papers is Charles Dickens",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of The Pickwick Papers is Charles Dickens.",
+   "归一化": "The author of The Pickwick Papers is Charles Dickens"
+  },
+  "抽取位置": 12151,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of the pickwick papers",
+  "_version": 202,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3267
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tom Clancy citizenship",
+  "等式": "Tom Clancy is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Tom Clancy is a citizen of United States of America.",
+   "归一化": "Tom Clancy is a citizen of United States of America"
+  },
+  "抽取位置": 12210,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:tom clancy|a citizen of",
+  "_version": 203,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14144
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Joseph Story education",
+  "等式": "The univeristy where Joseph Story was educated is Harvard University",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Joseph Story was educated is Harvard University.",
+   "归一化": "The univeristy where Joseph Story was educated is Harvard University"
+  },
+  "抽取位置": 12268,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where joseph story",
+  "_version": 204,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15633
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Corinne Bailey Rae education",
+  "等式": "The univeristy where Corinne Bailey Rae was educated is University of Leeds",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Corinne Bailey Rae was educated is University of Leeds.",
+   "归一化": "The univeristy where Corinne Bailey Rae was educated is University of Leeds"
+  },
+  "抽取位置": 12343,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where corinne bailey rae",
+  "_version": 205,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5446
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Republic of the Congo head of state",
+  "等式": "The name of the current head of state in Republic of the Congo is Denis Sassou-Nguesso",
+  "关系": "head of state",
+  "quote": {
+   "原文": "The name of the current head of state in Republic of the Congo is Denis Sassou-Nguesso.",
+   "归一化": "The name of the current head of state in Republic of the Congo is Denis Sassou-Nguesso"
+  },
+  "抽取位置": 12425,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the name of the current head of state in republic of the congo",
+  "_version": 206,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 2595
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Reykjavík continent",
+  "等式": "Reykjavík is located in the continent of Europe",
+  "关系": "continent",
+  "quote": {
+   "原文": "Reykjavík is located in the continent of Europe.",
+   "归一化": "Reykjavík is located in the continent of Europe"
+  },
+  "抽取位置": 12518,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:reykjavík|located in",
+  "_version": 207,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hunter × Hunter author",
+  "等式": "The author of Hunter × Hunter is Yoshihiro Togashi",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Hunter × Hunter is Yoshihiro Togashi.",
+   "归一化": "The author of Hunter × Hunter is Yoshihiro Togashi"
+  },
+  "抽取位置": 12572,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of hunter × hunter",
+  "_version": 208,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13302
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Eden Phillpotts citizenship",
+  "等式": "Eden Phillpotts is a citizen of United Kingdom",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Eden Phillpotts is a citizen of United Kingdom.",
+   "归一化": "Eden Phillpotts is a citizen of United Kingdom"
+  },
+  "抽取位置": 12629,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:eden phillpotts|a citizen of",
+  "_version": 209,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1576
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Molière place of death",
+  "等式": "Molière died in the city of Paris",
+  "关系": "place of death",
+  "quote": {
+   "原文": "Molière died in the city of Paris.",
+   "归一化": "Molière died in the city of Paris"
+  },
+  "抽取位置": 12682,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:molière|died in",
+  "_version": 210,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Green Eggs and Ham author",
+  "等式": "The author of Green Eggs and Ham is Dr. Seuss",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Green Eggs and Ham is Dr. Seuss.",
+   "归一化": "The author of Green Eggs and Ham is Dr. Seuss"
+  },
+  "抽取位置": 12722,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of green eggs and ham",
+  "_version": 211,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10106
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Harvey Mansfield education",
+  "等式": "The univeristy where Harvey Mansfield was educated is Harvard University",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Harvey Mansfield was educated is Harvard University.",
+   "归一化": "The univeristy where Harvey Mansfield was educated is Harvard University"
+  },
+  "抽取位置": 12774,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where harvey mansfield",
+  "_version": 212,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9047
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Queen Maria Josepha religion",
+  "等式": "Queen Maria Josepha is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Queen Maria Josepha is affiliated with the religion of Catholic Church.",
+   "归一化": "Queen Maria Josepha is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 12853,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:queen maria josepha|affiliated with",
+  "_version": 213,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tina Louise birthplace",
+  "等式": "Tina Louise was born in the city of New York City",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Tina Louise was born in the city of New York City.",
+   "归一化": "Tina Louise was born in the city of New York City"
+  },
+  "抽取位置": 12930,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:tina louise|born in",
+  "_version": 214,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Karl Liebknecht citizenship",
+  "等式": "Karl Liebknecht is a citizen of German Empire",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Karl Liebknecht is a citizen of German Empire.",
+   "归一化": "Karl Liebknecht is a citizen of German Empire"
+  },
+  "抽取位置": 12986,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:karl liebknecht|a citizen of",
+  "_version": 215,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9813
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Jules Verne child",
+  "等式": "Jules Verne's child is Michel Verne",
+  "关系": "child",
+  "quote": {
+   "原文": "Jules Verne's child is Michel Verne.",
+   "归一化": "Jules Verne's child is Michel Verne"
+  },
+  "抽取位置": 13038,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:jules verne's child",
+  "_version": 216,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17262
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bernard Berrian position",
+  "等式": "Bernard Berrian plays the position of wide receiver",
+  "关系": "position",
+  "quote": {
+   "原文": "Bernard Berrian plays the position of wide receiver.",
+   "归一化": "Bernard Berrian plays the position of wide receiver"
+  },
+  "抽取位置": 13080,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:bernard berrian|plays the position of",
+  "_version": 217,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17539
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Kate Hudson spouse",
+  "等式": "Kate Hudson is married to Chris Robinson",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Kate Hudson is married to Chris Robinson.",
+   "归一化": "Kate Hudson is married to Chris Robinson"
+  },
+  "抽取位置": 13138,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:kate hudson|married to",
+  "_version": 218,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "position of center",
+  "等式": "plays the position of center",
+  "关系": "position",
+  "quote": {
+   "原文": "ry plays the position of center.",
+   "归一化": "ry plays the position of center."
+  },
+  "抽取位置": 13194,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:plays the position of center",
+  "_version": 219,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Liam Fox citizenship",
+  "等式": "Liam Fox is a citizen of United Kingdom",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Liam Fox is a citizen of United Kingdom.",
+   "归一化": "Liam Fox is a citizen of United Kingdom."
+  },
+  "抽取位置": 13232,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:liam fox|a citizen of",
+  "_version": 220,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11797
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Demi Lovato citizenship",
+  "等式": "Demi Lovato is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Demi Lovato is a citizen of United States of America.",
+   "归一化": "Demi Lovato is a citizen of United States of America."
+  },
+  "抽取位置": 13278,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:demi lovato|a citizen of",
+  "_version": 221,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12858
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Hikaru Sato citizenship",
+  "等式": "Hikaru Sato is a citizen of Japan",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Hikaru Sato is a citizen of Japan.",
+   "归一化": "Hikaru Sato is a citizen of Japan."
+  },
+  "抽取位置": 13337,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:hikaru sato|a citizen of",
+  "_version": 222,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Maria Theresa of Austria religion",
+  "等式": "Maria Theresa of Austria is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Maria Theresa of Austria is affiliated with the religion of Catholic Church.",
+   "归一化": "Maria Theresa of Austria is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 13377,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:maria theresa of austria|affiliated with",
+  "_version": 223,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8480
+ },
+ {
+  "table": "facts",
+  "左值指标名": "ASM Clermont Auvergne sport",
+  "等式": "ASM Clermont Auvergne is associated with the sport of rugby union",
+  "关系": "sport",
+  "quote": {
+   "原文": "ASM Clermont Auvergne is associated with the sport of rugby union.",
+   "归一化": "ASM Clermont Auvergne is associated with the sport of rugby union."
+  },
+  "抽取位置": 13459,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:asm clermont auvergne|associated with",
+  "_version": 224,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7698
+ },
+ {
+  "table": "facts",
+  "左值指标名": "de Havilland founder",
+  "等式": "de Havilland was founded by Geoffrey de Havilland",
+  "关系": "founder",
+  "quote": {
+   "原文": "de Havilland was founded by Geoffrey de Havilland.",
+   "归一化": "de Havilland was founded by Geoffrey de Havilland."
+  },
+  "抽取位置": 13531,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:de havilland|founded by",
+  "_version": 225,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15566
+ },
+ {
+  "table": "facts",
+  "左值指标名": "author of Executive Order 13780",
+  "等式": "The author of Executive Order 13780 is Donald Trump",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Executive Order 13780 is Donald Trump.",
+   "归一化": "The author of Executive Order 13780 is Donald Trump."
+  },
+  "抽取位置": 13587,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of executive order 13780",
+  "_version": 226,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15809
+ },
+ {
+  "table": "facts",
+  "左值指标名": "50 Cent citizenship",
+  "等式": "50 Cent is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "50 Cent is a citizen of United States of America.",
+   "归一化": "50 Cent is a citizen of United States of America."
+  },
+  "抽取位置": 13645,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:50 cent|a citizen of",
+  "_version": 227,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "David Hasselhoff citizenship",
+  "等式": "David Hasselhoff is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "David Hasselhoff is a citizen of United States of America.",
+   "归一化": "David Hasselhoff is a citizen of United States of America."
+  },
+  "抽取位置": 13700,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:david hasselhoff|a citizen of",
+  "_version": 228,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8184
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Giulio Antonio Santorio religion",
+  "等式": "Giulio Antonio Santorio is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Giulio Antonio Santorio is affiliated with the religion of Catholic Church.",
+   "归一化": "Giulio Antonio Santorio is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 13764,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:giulio antonio santorio|affiliated with",
+  "_version": 229,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15259
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Pedro I religion",
+  "等式": "Pedro I is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Pedro I is affiliated with the religion of Catholic Church.",
+   "归一化": "Pedro I is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 13845,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:pedro i|affiliated with",
+  "_version": 230,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15844
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Roc Nation founder",
+  "等式": "Roc Nation was founded by Jay-Z",
+  "关系": "founder",
+  "quote": {
+   "原文": "Roc Nation was founded by Jay-Z.",
+   "归一化": "Roc Nation was founded by Jay-Z."
+  },
+  "抽取位置": 13910,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:roc nation|founded by",
+  "_version": 231,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "A. A. Milne birthplace",
+  "等式": "A. A. Milne was born in the city of London",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "A. A. Milne was born in the city of London.",
+   "归一化": "A. A. Milne was born in the city of London."
+  },
+  "抽取位置": 13948,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:a. a. milne|born in",
+  "_version": 232,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9909
+ },
+ {
+  "table": "facts",
+  "左值指标名": "defensive tackle sport",
+  "等式": "defensive tackle is associated with the sport of American football",
+  "关系": "sport",
+  "quote": {
+   "原文": "defensive tackle is associated with the sport of American football.",
+   "归一化": "defensive tackle is associated with the sport of American football."
+  },
+  "抽取位置": 13997,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:defensive tackle|associated with",
+  "_version": 233,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16947
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Ryan Howard position",
+  "等式": "Ryan Howard plays the position of first baseman",
+  "关系": "position",
+  "quote": {
+   "原文": "Ryan Howard plays the position of first baseman.",
+   "归一化": "Ryan Howard plays the position of first baseman."
+  },
+  "抽取位置": 14070,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:ryan howard|plays the position of",
+  "_version": 234,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16052
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Terry Pratchett genre",
+  "等式": "The type of music that Terry Pratchett plays is fantasy",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Terry Pratchett plays is fantasy.",
+   "归一化": "The type of music that Terry Pratchett plays is fantasy."
+  },
+  "抽取位置": 14124,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that terry pratchett",
+  "_version": 235,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7164
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Will Young genre",
+  "等式": "The type of music that Will Young plays is pop music",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Will Young plays is pop music.",
+   "归一化": "The type of music that Will Young plays is pop music."
+  },
+  "抽取位置": 14186,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that will young",
+  "_version": 236,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7523
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nintendo founder",
+  "等式": "Nintendo was founded by Fusajiro Yamauchi",
+  "关系": "founder",
+  "quote": {
+   "原文": "Nintendo was founded by Fusajiro Yamauchi.",
+   "归一化": "Nintendo was founded by Fusajiro Yamauchi."
+  },
+  "抽取位置": 14245,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nintendo|founded by",
+  "_version": 237,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16940
+ },
+ {
+  "table": "facts",
+  "左值指标名": "chairperson of Palestine Liberation Organization",
+  "等式": "The chairperson of Palestine Liberation Organization is Mahmoud Abbas",
+  "关系": "chairperson",
+  "quote": {
+   "原文": "The chairperson of Palestine Liberation Organization is Mahmoud Abbas.",
+   "归一化": "The chairperson of Palestine Liberation Organization is Mahmoud Abbas."
+  },
+  "抽取位置": 14293,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the chairperson of palestine liberation organization",
+  "_version": 238,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13786
+ },
+ {
+  "table": "facts",
+  "左值指标名": "William Lenthall education",
+  "等式": "The univeristy where William Lenthall was educated is University of Oxford",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where William Lenthall was educated is University of Oxford",
+   "归一化": "The univeristy where William Lenthall was educated is University of Oxford"
+  },
+  "抽取位置": 14441,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where william lenthall",
+  "_version": 239,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16590
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Milwaukee Brewers sport",
+  "等式": "Milwaukee Brewers is associated with the sport of baseball",
+  "关系": "sport",
+  "quote": {
+   "原文": "Milwaukee Brewers is associated with the sport of baseball",
+   "归一化": "Milwaukee Brewers is associated with the sport of baseball"
+  },
+  "抽取位置": 14522,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:milwaukee brewers|associated with",
+  "_version": 240,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12598
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Glee Project creator",
+  "等式": "The Glee Project was created by Ryan Murphy",
+  "关系": "author",
+  "quote": {
+   "原文": "The Glee Project was created by Ryan Murphy",
+   "归一化": "The Glee Project was created by Ryan Murphy"
+  },
+  "抽取位置": 14587,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the glee project|created by",
+  "_version": 241,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3224
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Grameen Bank founder",
+  "等式": "Grameen Bank was founded by Muhammad Yunus",
+  "关系": "founder",
+  "quote": {
+   "原文": "Grameen Bank was founded by Muhammad Yunus",
+   "归一化": "Grameen Bank was founded by Muhammad Yunus"
+  },
+  "抽取位置": 14637,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:grameen bank|founded by",
+  "_version": 242,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13779
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Joan Laporta citizenship",
+  "等式": "Joan Laporta is a citizen of Spain",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Joan Laporta is a citizen of Spain",
+   "归一化": "Joan Laporta is a citizen of Spain"
+  },
+  "抽取位置": 14686,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:joan laporta|a citizen of",
+  "_version": 243,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Mick Jagger citizenship",
+  "等式": "Mick Jagger is a citizen of United Kingdom",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Mick Jagger is a citizen of United Kingdom",
+   "归一化": "Mick Jagger is a citizen of United Kingdom"
+  },
+  "抽取位置": 14727,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:mick jagger|a citizen of",
+  "_version": 244,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tabaré Vázquez birthplace",
+  "等式": "Tabaré Vázquez was born in the city of Montevideo",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Tabaré Vázquez was born in the city of Montevideo",
+   "归一化": "Tabaré Vázquez was born in the city of Montevideo"
+  },
+  "抽取位置": 14776,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:tabaré vázquez|born in",
+  "_version": 245,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Scandal original broadcaster",
+  "等式": "The origianl broadcaster of Scandal is American Broadcasting Company",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of Scandal is American Broadcasting Company",
+   "归一化": "The origianl broadcaster of Scandal is American Broadcasting Company"
+  },
+  "抽取位置": 14832,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of scandal",
+  "_version": 246,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Raul Meireles position",
+  "等式": "Raul Meireles plays the position of midfielder",
+  "关系": "position",
+  "quote": {
+   "原文": "Raul Meireles plays the position of midfielder",
+   "归一化": "Raul Meireles plays the position of midfielder"
+  },
+  "抽取位置": 14907,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:raul meireles|plays the position of",
+  "_version": 247,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5172
+ },
+ {
+  "table": "facts",
+  "左值指标名": "AFC Wimbledon head coach",
+  "等式": "The head coach of AFC Wimbledon is Neal Ardley",
+  "关系": "head coach",
+  "quote": {
+   "原文": "The head coach of AFC Wimbledon is Neal Ardley",
+   "归一化": "The head coach of AFC Wimbledon is Neal Ardley"
+  },
+  "抽取位置": 14960,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the head coach of afc wimbledon",
+  "_version": 248,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13241
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Jacopo Tintoretto religion",
+  "等式": "Jacopo Tintoretto is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Jacopo Tintoretto is affiliated with the religion of Catholic Church",
+   "归一化": "Jacopo Tintoretto is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 15013,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:jacopo tintoretto|affiliated with",
+  "_version": 249,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14165
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Henrietta Maria of France spouse",
+  "等式": "Henrietta Maria of France is married to Charles I of England",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Henrietta Maria of France is married to Charles I of England",
+   "归一化": "Henrietta Maria of France is married to Charles I of England"
+  },
+  "抽取位置": 15088,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:henrietta maria of france|married to",
+  "_version": 250,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6656
+ },
+ {
+  "table": "facts",
+  "左值指标名": "FC Poltava sport",
+  "等式": "FC Poltava is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "FC Poltava is associated with the sport of association football",
+   "归一化": "FC Poltava is associated with the sport of association football"
+  },
+  "抽取位置": 15155,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:fc poltava|associated with",
+  "_version": 251,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15303
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Albert Camus education",
+  "等式": "The univeristy where Albert Camus was educated is University of Algiers",
+  "关系": "education",
+  "quote": {
+   "原文": "The univeristy where Albert Camus was educated is University of Algiers",
+   "归一化": "The univeristy where Albert Camus was educated is University of Algiers"
+  },
+  "抽取位置": 15225,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the univeristy where albert camus",
+  "_version": 252,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3913
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Blake Shelton genre",
+  "等式": "The type of music that Blake Shelton plays is country music",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Blake Shelton plays is country music",
+   "归一化": "The type of music that Blake Shelton plays is country music"
+  },
+  "抽取位置": 15303,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that blake shelton",
+  "_version": 253,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 16670
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Pablo Prigioni position",
+  "等式": "Pablo Prigioni plays the position of point guard",
+  "关系": "position",
+  "quote": {
+   "原文": "Pablo Prigioni plays the position of point guard",
+   "归一化": "Pablo Prigioni plays the position of point guard"
+  },
+  "抽取位置": 15369,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:pablo prigioni|plays the position of",
+  "_version": 254,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12027
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Eugénie de Montijo spouse",
+  "等式": "Eugénie de Montijo is married to Napoleon III",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Eugénie de Montijo is married to Napoleon III",
+   "归一化": "Eugénie de Montijo is married to Napoleon III"
+  },
+  "抽取位置": 15424,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:eugénie de montijo|married to",
+  "_version": 255,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17966
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nevil Maskelyne religion",
+  "等式": "Nevil Maskelyne is affiliated with the religion of Anglicanism",
+  "关系": "religion",
+  "quote": {
+   "原文": "Nevil Maskelyne is affiliated with the religion of Anglicanism",
+   "归一化": "Nevil Maskelyne is affiliated with the religion of Anglicanism"
+  },
+  "抽取位置": 15476,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nevil maskelyne|affiliated with",
+  "_version": 256,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 12772
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Pirkkala official language",
+  "等式": "The official language of Pirkkala is Finnish",
+  "关系": "official language",
+  "quote": {
+   "原文": "The official language of Pirkkala is Finnish",
+   "归一化": "The official language of Pirkkala is Finnish"
+  },
+  "抽取位置": 15545,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the official language of pirkkala",
+  "_version": 257,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10854
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Wilhelm II language",
+  "等式": "Wilhelm II speaks the language of German",
+  "关系": "original language",
+  "quote": {
+   "原文": "Wilhelm II speaks the language of German.",
+   "归一化": "Wilhelm II speaks the language of German."
+  },
+  "抽取位置": 15596,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:wilhelm ii|speaks the language of",
+  "_version": 258,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 4074
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Gesta Danorum author",
+  "等式": "The author of Gesta Danorum is Saxo Grammaticus",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Gesta Danorum is Saxo Grammaticus.",
+   "归一化": "The author of Gesta Danorum is Saxo Grammaticus."
+  },
+  "抽取位置": 15643,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of gesta danorum",
+  "_version": 259,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5842
+ },
+ {
+  "table": "facts",
+  "左值指标名": "UEFA Euro 2000 qualifying sport",
+  "等式": "UEFA Euro 2000 qualifying is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "UEFA Euro 2000 qualifying is associated with the sport of association football.",
+   "归一化": "UEFA Euro 2000 qualifying is associated with the sport of association football."
+  },
+  "抽取位置": 15697,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:uefa euro 2000 qualifying|associated with",
+  "_version": 260,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14818
+ },
+ {
+  "table": "facts",
+  "左值指标名": "David Beckham position",
+  "等式": "David Beckham plays the position of midfielder",
+  "关系": "position",
+  "quote": {
+   "原文": "David Beckham plays the position of midfielder.",
+   "归一化": "David Beckham plays the position of midfielder."
+  },
+  "抽取位置": 15782,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:david beckham|plays the position of",
+  "_version": 261,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17655
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The Dark Knight Returns author",
+  "等式": "The author of The Dark Knight Returns is Frank Miller",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of The Dark Knight Returns is Frank Miller.",
+   "归一化": "The author of The Dark Knight Returns is Frank Miller."
+  },
+  "抽取位置": 15835,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of the dark knight returns",
+  "_version": 262,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14089
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Cardiff University headquarters location",
+  "等式": "The headquarters of Cardiff University is located in the city of Cardiff",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Cardiff University is located in the city of Cardiff.",
+   "归一化": "The headquarters of Cardiff University is located in the city of Cardiff."
+  },
+  "抽取位置": 15895,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of cardiff university|located in",
+  "_version": 263,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 302
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Don Quixote author",
+  "等式": "The author of Don Quixote is Miguel de Cervantes",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of Don Quixote is Miguel de Cervantes.",
+   "归一化": "The author of Don Quixote is Miguel de Cervantes."
+  },
+  "抽取位置": 15974,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the author of don quixote",
+  "_version": 264,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1594
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Adam Silver citizenship",
+  "等式": "Adam Silver is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Adam Silver is a citizen of United States of America.",
+   "归一化": "Adam Silver is a citizen of United States of America."
+  },
+  "抽取位置": 16029,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:adam silver|a citizen of",
+  "_version": 265,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "James Reston employer",
+  "等式": "James Reston is employed by The New York Times",
+  "关系": "employer",
+  "quote": {
+   "原文": "James Reston is employed by The New York Times.",
+   "归一化": "James Reston is employed by The New York Times."
+  },
+  "抽取位置": 16088,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:james reston|employed by",
+  "_version": 266,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 3504
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Studebaker country of origin",
+  "等式": "Studebaker was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "Studebaker was created in the country of United States of America.",
+   "归一化": "Studebaker was created in the country of United States of America."
+  },
+  "抽取位置": 16141,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:studebaker|created in",
+  "_version": 267,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5385
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Virginia Bottomley citizenship",
+  "等式": "Virginia Bottomley is a citizen of United Kingdom",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Virginia Bottomley is a citizen of United Kingdom.",
+   "归一化": "Virginia Bottomley is a citizen of United Kingdom."
+  },
+  "抽取位置": 16213,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:virginia bottomley|a citizen of",
+  "_version": 268,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15703
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Pedro Arrupe religion",
+  "等式": "Pedro Arrupe is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "Pedro Arrupe is affiliated with the religion of Catholic Church.",
+   "归一化": "Pedro Arrupe is affiliated with the religion of Catholic Church."
+  },
+  "抽取位置": 16269,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:pedro arrupe|affiliated with",
+  "_version": 269,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Aki Takase genre",
+  "等式": "The type of music that Aki Takase plays is jazz",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Aki Takase plays is jazz.",
+   "归一化": "The type of music that Aki Takase plays is jazz."
+  },
+  "抽取位置": 16339,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the type of music that aki takase",
+  "_version": 270,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6962
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Bungie headquarters location",
+  "等式": "The headquarters of Bungie is located in the city of Bellevue",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of Bungie is located in the city of Bellevue.",
+   "归一化": "The headquarters of Bungie is located in the city of Bellevue."
+  },
+  "抽取位置": 16393,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of bungie|located in",
+  "_version": 271,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 17354
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Garry Kasparov sport",
+  "等式": "Garry Kasparov is associated with the sport of chess",
+  "关系": "sport",
+  "quote": {
+   "原文": "Garry Kasparov is associated with the sport of chess.",
+   "归一化": "Garry Kasparov is associated with the sport of chess."
+  },
+  "抽取位置": 16461,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:garry kasparov|associated with",
+  "_version": 272,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15081
+ },
+ {
+  "table": "facts",
+  "左值指标名": "VTB United League sport",
+  "等式": "VTB United League is associated with the sport of basketball",
+  "关系": "sport",
+  "quote": {
+   "原文": "VTB United League is associated with the sport of basketball.",
+   "归一化": "VTB United League is associated with the sport of basketball."
+  },
+  "抽取位置": 16520,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:vtb united league|associated with",
+  "_version": 273,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14035
+ },
+ {
+  "table": "facts",
+  "左值指标名": "A Charlie Brown Christmas author",
+  "等式": "A Charlie Brown Christmas was created by Charles M. Schulz",
+  "关系": "author",
+  "quote": {
+   "原文": "A Charlie Brown Christmas was created by Charles M. Schulz.",
+   "归一化": "A Charlie Brown Christmas was created by Charles M. Schulz."
+  },
+  "抽取位置": 16587,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:a charlie brown christmas|created by",
+  "_version": 274,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 384
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Charles Messier citizenship",
+  "等式": "Charles Messier is a citizen of France",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Charles Messier is a citizen of France.",
+   "归一化": "Charles Messier is a citizen of France."
+  },
+  "抽取位置": 16652,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:charles messier|a citizen of",
+  "_version": 275,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5776
+ },
+ {
+  "table": "facts",
+  "左值指标名": "The West Wing original broadcaster",
+  "等式": "The origianl broadcaster of The West Wing is NBC",
+  "关系": "original broadcaster",
+  "quote": {
+   "原文": "The origianl broadcaster of The West Wing is NBC.",
+   "归一化": "The origianl broadcaster of The West Wing is NBC."
+  },
+  "抽取位置": 16697,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the origianl broadcaster of the west wing",
+  "_version": 276,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "A Farewell to Arms country of origin",
+  "等式": "A Farewell to Arms was created in the country of United States of America",
+  "关系": "country of origin",
+  "quote": {
+   "原文": "A Farewell to Arms was created in the country of United States of America.",
+   "归一化": "A Farewell to Arms was created in the country of United States of America."
+  },
+  "抽取位置": 16808,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:a farewell to arms|created in",
+  "_version": 277,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 614
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Igor of Kiev spouse",
+  "等式": "Igor of Kiev is married to Olga of Kiev",
+  "关系": "spouse",
+  "quote": {
+   "原文": "Igor of Kiev is married to Olga of Kiev.",
+   "归一化": "Igor of Kiev is married to Olga of Kiev."
+  },
+  "抽取位置": 16888,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:igor of kiev|married to",
+  "_version": 278,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Willy Messerschmitt citizenship",
+  "等式": "Willy Messerschmitt is a citizen of Germany",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Willy Messerschmitt is a citizen of Germany.",
+   "归一化": "Willy Messerschmitt is a citizen of Germany."
+  },
+  "抽取位置": 16934,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:willy messerschmitt|a citizen of",
+  "_version": 279,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13889
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Nichita Stănescu original language",
+  "等式": "Nichita Stănescu speaks the language of Romanian",
+  "关系": "original language",
+  "quote": {
+   "原文": "Nichita Stănescu speaks the language of Romanian.",
+   "归一化": "Nichita Stănescu speaks the language of Romanian."
+  },
+  "抽取位置": 16984,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:nichita stănescu|speaks the language of",
+  "_version": 280,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Niels Bohr birthplace",
+  "等式": "Niels Bohr was born in the city of Copenhagen",
+  "关系": "birthplace",
+  "quote": {
+   "原文": "Niels Bohr was born in the city of Copenhagen.",
+   "归一化": "Niels Bohr was born in the city of Copenhagen."
+  },
+  "抽取位置": 17039,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:niels bohr|born in",
+  "_version": 281,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Whig Party chairperson",
+  "等式": "The chairperson of Whig Party is Henry Clay",
+  "关系": "chairperson",
+  "quote": {
+   "原文": "The chairperson of Whig Party is Henry Clay.",
+   "归一化": "The chairperson of Whig Party is Henry Clay."
+  },
+  "抽取位置": 17091,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the chairperson of whig party",
+  "_version": 282,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 1714
+ },
+ {
+  "table": "facts",
+  "左值指标名": "David Price position",
+  "等式": "David Price plays the position of starting pitcher",
+  "关系": "position",
+  "quote": {
+   "原文": "David Price plays the position of starting pitcher.",
+   "归一化": "David Price plays the position of starting pitcher."
+  },
+  "抽取位置": 17141,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:david price|plays the position of",
+  "_version": 283,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 6910
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Andrew Carnegie citizenship",
+  "等式": "Andrew Carnegie is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Andrew Carnegie is a citizen of United States of America.",
+   "归一化": "Andrew Carnegie is a citizen of United States of America."
+  },
+  "抽取位置": 17198,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:andrew carnegie|a citizen of",
+  "_version": 284,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 10581
+ },
+ {
+  "table": "facts",
+  "左值指标名": "2010 FIFA World Cup sport",
+  "等式": "2010 FIFA World Cup is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "2010 FIFA World Cup is associated with the sport of association football.",
+   "归一化": "2010 FIFA World Cup is associated with the sport of association football."
+  },
+  "抽取位置": 17261,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:2010 fifa world cup|associated with",
+  "_version": 285,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "University of Leeds headquarters location",
+  "等式": "The headquarters of University of Leeds is located in the city of Leeds",
+  "关系": "headquarters location",
+  "quote": {
+   "原文": "The headquarters of University of Leeds is located in the city of Leeds.",
+   "归一化": "The headquarters of University of Leeds is located in the city of Leeds."
+  },
+  "抽取位置": 17340,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:the headquarters of university of leeds|located in",
+  "_version": 286,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15405
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Dan Povenmire citizenship",
+  "等式": "Dan Povenmire is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Dan Povenmire is a citizen of United States of America.",
+   "归一化": "Dan Povenmire is a citizen of United States of America."
+  },
+  "抽取位置": 17418,
+  "source_chunk_id": "ctx0_c0",
+  "_item_key": "fact:dan povenmire|a citizen of",
+  "_version": 287,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": null
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Søren Kierkegaard citizenship",
+  "等式": "Søren Kierkegaard is a citizen of Denmark",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Søren Kierkegaard is a citizen of Denmark.",
+   "归一化": "Søren Kierkegaard is a citizen of Denmark"
+  },
+  "抽取位置": 0,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:søren kierkegaard|a citizen of",
+  "_version": 288,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11528
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Julia Wolfe citizenship",
+  "等式": "Julia Wolfe is a citizen of United States of America",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Julia Wolfe is a citizen of United States of America.",
+   "归一化": "Julia Wolfe is a citizen of United States of America"
+  },
+  "抽取位置": 48,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:julia wolfe|a citizen of",
+  "_version": 289,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 15380
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Kenley Jansen position",
+  "等式": "Kenley Jansen plays the position of closer",
+  "关系": "position",
+  "quote": {
+   "原文": "Kenley Jansen plays the position of closer.",
+   "归一化": "Kenley Jansen plays the position of closer"
+  },
+  "抽取位置": 107,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:kenley jansen|plays the position of",
+  "_version": 290,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 7906
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Alain Perrin sport",
+  "等式": "Alain Perrin is associated with the sport of association football",
+  "关系": "sport",
+  "quote": {
+   "原文": "Alain Perrin is associated with the sport of association football.",
+   "归一化": "Alain Perrin is associated with the sport of association football"
+  },
+  "抽取位置": 156,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:alain perrin|associated with",
+  "_version": 291,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 13778
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Don Alias genre",
+  "等式": "The type of music that Don Alias plays is jazz",
+  "关系": "genre",
+  "quote": {
+   "原文": "The type of music that Don Alias plays is jazz.",
+   "归一化": "The type of music that Don Alias plays is jazz"
+  },
+  "抽取位置": 228,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:the type of music that don alias",
+  "_version": 292,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 11378
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Tomokazu Seki citizenship",
+  "等式": "Tomokazu Seki is a citizen of Japan",
+  "关系": "citizenship",
+  "quote": {
+   "原文": "Tomokazu Seki is a citizen of Japan.",
+   "归一化": "Tomokazu Seki is a citizen of Japan"
+  },
+  "抽取位置": 281,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:tomokazu seki|a citizen of",
+  "_version": 293,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 14415
+ },
+ {
+  "table": "facts",
+  "左值指标名": "Russia capital",
+  "等式": "The capital of Russia is Moscow",
+  "关系": "capital",
+  "quote": {
+   "原文": "The capital of Russia is Moscow.",
+   "归一化": "The capital of Russia is Moscow"
+  },
+  "抽取位置": 323,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:the capital of russia",
+  "_version": 294,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 8352
+ },
+ {
+  "table": "facts",
+  "左值指标名": "John Paul I religion",
+  "等式": "John Paul I is affiliated with the religion of Catholic Church",
+  "关系": "religion",
+  "quote": {
+   "原文": "John Paul I is affiliated with the religion of Catholic Church.",
+   "归一化": "John Paul I is affiliated with the religion of Catholic Church"
+  },
+  "抽取位置": 361,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:john paul i|affiliated with",
+  "_version": 295,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 9738
+ },
+ {
+  "table": "facts",
+  "左值指标名": "She Stoops to Conquer author",
+  "等式": "The author of She Stoops to Conquer is Oliver Goldsmith",
+  "关系": "author",
+  "quote": {
+   "原文": "The author of She Stoops to Conquer is Oliver Goldsmith.",
+   "归一化": "The author of She Stoops to Conquer is Oliver Goldsmith"
+  },
+  "抽取位置": 430,
+  "source_chunk_id": "ctx0_c1",
+  "_item_key": "fact:the author of she stoops to conquer",
+  "_version": 296,
+  "valid_from": null,
+  "valid_to": null,
+  "invalidated_at": 5163
+ }
+]
