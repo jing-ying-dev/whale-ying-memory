@@ -62,6 +62,9 @@ class Row:
     valid_to: str | None
     invalidated_at: int | None
     payload: dict
+    # 折叠时标「同键多值 = 有争议」。2026-12-06 起是**声明字段**（以前是 fold 里临时挂的动态属性，
+    # 检查器看不见、也不会被清零）。它是提示，不是删除依据，更没有下游消费者。
+    conflict: bool = False
 
 
 def normalize(raw: dict) -> Row:
@@ -77,6 +80,7 @@ def normalize(raw: dict) -> Row:
         valid_to=raw.get("valid_to"),
         invalidated_at=raw.get("invalidated_at"),
         payload=raw,
+        conflict=bool(raw.get("conflict")),
     )
 
 
@@ -84,7 +88,11 @@ def is_quotable(row: Row, source_texts: dict[str, str] | None = None) -> bool:
     """能不能把**原文**递出去：必须 `level=char` 且验过 `text[start:end] == verbatim`。
 
     没有原文可回查 ⇒ 不可引用（宁可只给 chunk id，也不假装验过）。
+    ⚠️ 空 `verbatim` 一律不可引用：`text[0:0] == ""` 恒真，否则空行会被判成「验过」
+    （2026-12-06 M3 审查第 7 条；`report()` 那边本来就把空 verbatim 当 problem，两处要对齐）。
     """
+    if not row.verbatim:
+        return False
     if row.source_span.get("level") != "char":
         return False
     chunk_id = row.payload.get("source_chunk_id")

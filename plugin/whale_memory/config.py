@@ -10,7 +10,10 @@ import hashlib
 import json
 from dataclasses import asdict, dataclass, field
 
-TABLES_DEFAULT = ("facts", "cards")
+TABLES_DEFAULT = ("facts", "metrics", "cards", "identities")
+# ⚠️ 2026-12-06：旧默认是 ("facts","cards")，但 `tables` 从来没被 `store` 用来过滤 ——
+#    配置说的和跑出来的不一致（M3 外部审查第 8 条）。现在 `store.folded()/search()` 真的按它过滤，
+#    默认取全四表（＝改前实际行为），所以**行为不变、配置变真**。
 # 重建一致率下限（鲸鲸 P823/P827）：守的是「行和 chunk 对得上」，**不证明抽取质量**；不进配置指纹。
 REPLAY_MIN = 0.80
 

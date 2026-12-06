@@ -105,8 +105,16 @@ class MemoryStore:
         """兼容入口：只要硬失败。"""
         return self.report()["problems"]
 
+    def _select(self, rows: list[Row]) -> list[Row]:
+        """按 `config.tables` 过滤（2026-12-06 起真生效；旧版这个字段只进了指纹）。"""
+        tables = tuple(self.config.tables or ())
+        if not tables:
+            return rows
+        return [row for row in rows if row.table in tables]
+
     def folded(self) -> list[Row]:
-        return fold_latest(self.rows) if self.config.fold else list(self.rows)
+        rows = fold_latest(self.rows) if self.config.fold else list(self.rows)
+        return self._select(rows)
 
     def search(
         self,

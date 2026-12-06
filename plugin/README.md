@@ -12,7 +12,7 @@
   - `level=none`：硬失败。
   **`chunk` 与 `char` 不混为一谈**（混了就是把「假精确」当精确）；没有原文可回查的 char 标 `unverifiable`，也不当成验过。
 - **C1 输出侧**：检索命中带 `quotable` —— **只有 `char` 级且 `text[start:end] == verbatim` 验过的命中才给 `quote`**；`chunk` 级 / 无原文可查的只给 `hint`（chunk id / 表名+行号），**不给原文**。检查层说「不可验」、输出层就不能照样递原文。
-- **折叠**：facts / metrics 按 `_item_key` 保最高 `_version`，丢掉 `invalidated_at` 非空的。
+- **折叠（P2，2026-12-06 起）**：只去**逐字重复**（同 table + 同内容），不按 `_version` / `invalidated_at` 删行；同键多值全留、标 `conflict`（只是提示，不是删除依据）。
 - **检索**：BM25（CJK bigram ＋ ASCII 词）over 逐字原文；**多字段默认关（C2）**——Memora A/B 已证不增益。
 - **抽取开关（D1/C3）**：默认 `false`；要开必须有 decision record ＋ 统计产物 ＋ sha256，且：
   - `config_fingerprint` 必须与当前配置一致（**决定要有对象**，配置一改旧记录失效）；
@@ -63,7 +63,7 @@ py -3 tests\test_core.py   # 单测：归一化 / 折叠 / 分词 / 打分 / 确
 - 检索是**纯词面**（CJK bigram）：同义、改写召回不了。这是词面法的天花板，不是 bug。
 - **中文用 bigram**（不是词典/模型），中英混排吃亏。
 - **本体不调 LLM**：抽取、作答都在外面接；v0 只做存储 / 折叠 / 检索 / 闸门。
-- **折叠只按 `_item_key` + `_version`**：措辞变了、主键不同的同一事实压不住 —— 已知缺口（参考实现里也是同一处），v0 不加语义去重。
+- **折叠只做「同内容去重」**：措辞变了（同一事实换句话写）压不住 —— 已知缺口，v0 不加语义去重。旧版按 `_item_key` + 版本删行，会系统性删掉真值（金标在库 90→100），已废弃。
 - **chunk 级 span 是粗粒度**：300 行的 chunk 里定位等于没定位；这类行**不能**进逐字引用结果。要升级就得补「chunk → 原文」的映射，让 `text[start:end] == verbatim` 能真验。
 - **报检索分必须写实现**（k1/b/分词/CJK 处理），否则不可比（手搓 BM25 与 rank_bm25 同参数能差 5pp，鲸鲸 P802）。
 - v0 没有向量腿；要接也得先有判据（≥30 张卡量 top-3 recall，同义掉 >20% 才当 rerank）。

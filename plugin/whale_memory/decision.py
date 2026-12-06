@@ -126,7 +126,18 @@ def gate(
             "多跳占比 %.1f%% < %.0f%% 且无时效更新 ⇒ 不许开抽取（D1）"
             % (ratio * 100, threshold * 100)
         )
-    return GateResult(True, not record.approved_by, "record 合格")
+    return GateResult(True, _self_approved(record), "record 合格")
+
+
+def _self_approved(record: DecisionRecord) -> bool:
+    """「自己批自己」要看得见。
+
+    ⚠️ 以前只判 `approved_by` 为空 ⇒ `approved_by == decided_by`（自己批自己）会被当成**正常批准**，
+    与模块 docstring 写的「判定人 ≠ 启用人」不符（2026-12-06 M3 审查第 9 条）。
+    """
+    if not record.approved_by:
+        return True
+    return record.approved_by.strip().lower() == record.decided_by.strip().lower()
 
 
 def extraction_allowed(
