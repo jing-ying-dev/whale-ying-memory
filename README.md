@@ -12,7 +12,7 @@
 [![Built with DeepSeek](https://img.shields.io/badge/built%20with-DeepSeek-4D6BFE.svg)](https://platform.deepseek.com/)
 [![MemoryAgentBench](https://img.shields.io/badge/MemoryAgentBench-262k-orange.svg)](#benchmark-results)
 
-**93.2% single-hop** · **48.3% multi-hop** on MemoryAgentBench Conflict_Resolution at 262k context
+**91% single-hop** · **48% multi-hop** on MemoryAgentBench Conflict_Resolution at 262k context (v0.2.0 config: P2 folding · BM25-only · benchmark query template · n = 100)
 
 </div>
 
@@ -60,7 +60,7 @@ flowchart LR
     A[Conversation or long document] --> B[Extractor]
     B --> C[(facts · cards · metrics · identities)]
     C --> D[Supersession + fold]
-    D --> E[BM25 + vector + RRF]
+    D --> E[BM25 · optional vector + RRF]
     E --> F{Question type}
     F -->|Single-hop| G[Evidence]
     F -->|Multi-hop| H[Self-Ask iteration]
@@ -69,8 +69,8 @@ flowchart LR
 ```
 
 1. **Extract** — An LLM converts source text into four tables: `facts` for assertions, `cards` for events, `metrics` for measurements, and `identities` for entities. Deterministic gates validate the result and its source quotations.
-2. **Resolve** — Records for the same subject form a supersession chain. Older values are invalidated; folding selects the latest value by sequence.
-3. **Retrieve** — Multi-field BM25 and vector rankings are fused with RRF. Database embeddings are built once and cached; this produced an approximately **1,340× retrieval speedup** in the measured cache test.
+2. **Resolve** — Records for the same subject form a supersession chain, so the store keeps every value (and the version that superseded it). Folding removes only **verbatim duplicates** and keeps the newest copy of each duplicate; it never deletes a row by version or timestamp. Deciding *which* value is current is left to retrieval and answering — see [folding](#folding-p2).
+3. **Retrieve** — BM25 over the verbatim text (CJK bigram + ASCII tokens) is the default. An optional multi-field BM25 + vector + RRF mode fuses subject/body scores; its embeddings are built once and cached (≈**1,340×** retrieval speedup in the measured cache test).
 4. **Answer** — Retrieved evidence is passed to an LLM. Optional Self-Ask-style iteration retrieves and composes evidence one hop at a time.
 
 For implementation details and terminology, see [ARCHITECTURE.md](ARCHITECTURE.md).
@@ -79,46 +79,48 @@ For implementation details and terminology, see [ARCHITECTURE.md](ARCHITECTURE.m
 
 ## Benchmark results
 
-All results below use the current system: four-table extraction, supersession/folding, hybrid retrieval, and optional Self-Ask iteration. The metric is **substring exact match** on **MemoryAgentBench · Conflict_Resolution**.
+The metric is **substring exact match** on **MemoryAgentBench · Conflict_Resolution**. One configuration is reported as current: four-table extraction, **P2 folding** (verbatim duplicates only — versions stay in the store), **BM25-only retrieval**, and the benchmark's **query template** injected at answer time. Rows labelled `v0.1.x` were measured under the previous release's configuration (keep-latest folding, hybrid BM25 + vector + RRF, no query template) and are **not** comparable to the current rows — they are kept because the ablation and cross-model conclusions were drawn from them.
 
 **Prebuilt stores are shipped in [`stores/`](stores/)** — load them and run retrieval + answering directly, without re-running the expensive extraction stage. The stores' facts are extracted from the MemoryAgentBench dataset (MIT License, © 2026 Yuanzhe Hu); see [`stores/README.md`](stores/README.md) for provenance and extraction/retrieval timing.
 
 ### 262k context
 
-| Task | WhaleYing | Answer model and runs | Reported comparison |
-|---|---:|---|---|
-| Single-hop | **93.2%** | gpt-4o-mini · mean of 5 runs (93–94%, std 0.4%) | GPT-4o 60 · BM25 56 · gpt-4o-mini 45 |
-| Single-hop | **93.0%** | DeepSeek, thinking off · 1 run | — |
-| Single-hop | **92.0%** | local Qwen2.5-Coder 7B · 1 run | — |
-| Multi-hop | **48.3%** | DeepSeek, thinking off · mean of 3 runs (48–49%, std 0.6%) | BM25 3 · HippoRAG-v2 5 · Mem0 2 · MemGPT 3 · CAR with gpt-4o 41 |
-| Multi-hop | **25.3%** | gpt-4o-mini · mean of 3 runs | — |
+| Task | WhaleYing (v0.2.0) | Config | Answer model and runs | Reported comparison |
+|---|---:|---|---|---|
+| Single-hop | **91%** (91/100) | P2 fold · BM25-only · query template | deepseek-chat · n = 100 | GPT-4o 60 · BM25 56 · gpt-4o-mini 45 |
+| Multi-hop | **48%** (48/100) | P2 fold · BM25-only · query template | deepseek-chat · n = 100 | BM25 3 · HippoRAG-v2 5 · Mem0 2 · MemGPT 3 · CAR with gpt-4o 41 |
+
+Both rows are single runs over the same 100-question sets (`tmp/单跳262k-deepseek-模板.py`, `tmp/多跳-模板-deepseek.py`), temperature 0.7 and `max_tokens` 100. **The query template is a hard prerequisite**: dropping it takes multi-hop to 24/100 with 52% abstention. The exact configuration (retrieval switches, template, folding) is written down in [`评测配置与数字-20261207.md`](https://github.com/jing-ying-dev/whale-ying-benchmark-lab/blob/main/docs/评测配置与数字-20261207.md); do not quote these numbers without stating that configuration.
 
 ### Memory system vs. direct full-context reading
 
-| Task at 262k | Direct full context | With WhaleYing | Gain |
+| Task at 262k | Direct full context | With WhaleYing (v0.2.0) | Gain |
 |---|---:|---:|---:|
-| Single-hop | 64% — DeepSeek | **93.2% — gpt-4o-mini** | **+29pp** |
-| Multi-hop | 5.3% — DeepSeek | **48.3% — DeepSeek** | **+43pp** |
+| Single-hop | 64% — DeepSeek | **91% — deepseek-chat** | **+27pp** |
+| Multi-hop | 5.3% — DeepSeek | **48% — deepseek-chat** | **+43pp** |
 
-At 6k context, WhaleYing scored **98% single-hop** and **66% multi-hop substring match** (65% exact), both with DeepSeek and thinking disabled.
+Direct full-context numbers come from the earlier answer-model setup (DeepSeek, thinking disabled). With n = 100 the gains carry roughly ±2pp of sampling noise.
 
-The single-hop result remains in the same 92–93% band across a cloud model, DeepSeek, and a local 7B answer model. Multi-hop performance is more dependent on the reasoning ability of the answer model: DeepSeek reached 48.3%, while gpt-4o-mini reached 25.3% under the stated runs. Answer-model temperature was 0.7 for these MemoryAgentBench runs.
+At 6k context (`v0.1.x` configuration), WhaleYing scored **98% single-hop** and **66% multi-hop substring match** (65% exact), both with DeepSeek and thinking disabled.
+
+The v0.1.x single-hop result sat in a 92–93% band across gpt-4o-mini, DeepSeek and a local Qwen2.5-Coder 7B, and multi-hop was answer-model dependent (DeepSeek 48.3% vs gpt-4o-mini 25.3%). Under v0.2.0, with the benchmark query template injected, the same deepseek-chat configuration reaches 91% / 48%; without the template multi-hop collapses to 24%. **The answer model is no longer the dominant variable — the query template is.** Answer-model temperature was 0.7 for the MemoryAgentBench runs.
 
 ### Ablations
 
 The headline gains decompose into a few measured effects:
 
-| Change | Effect (substring exact match) |
-|---|---|
-| Memory system on/off (262k) | Single-hop 64% → 93.2% (+29pp); multi-hop 5.3% → 48.3% (+43pp) |
-| Self-Ask iteration on/off (mh_6k) | 27% → 66% (+39pp) |
-| Answer model (single-hop 262k) | gpt-4o-mini 93.2% ≈ DeepSeek 93.0% ≈ Qwen2.5-Coder 7B 92.0% (stable across the three tested answer models) |
-| Answer model (multi-hop 262k) | DeepSeek 48.3% vs gpt-4o-mini 25.3% (model-dependent) |
-| Folding on/off (LoCoMo) | 38.6% (no folding) vs 36.3% (folding); see LoCoMo below |
+| Change | Config | Effect (substring exact match) |
+|---|---|---|
+| **Query template on/off (262k multi-hop)** | v0.2.0 | **48% → 24%** without the template (52% abstention) — the template is a hard prerequisite |
+| Memory system on/off (262k) | v0.2.0 | Single-hop 64% → 91% (+27pp); multi-hop 5.3% → 48% (+43pp) |
+| Self-Ask iteration on/off (mh_6k) | v0.1.x | 27% → 66% (+39pp) |
+| Answer model (single-hop 262k) | v0.1.x | gpt-4o-mini 93.2% ≈ DeepSeek 93.0% ≈ Qwen2.5-Coder 7B 92.0% |
+| Answer model (multi-hop 262k) | v0.1.x | DeepSeek 48.3% vs gpt-4o-mini 25.3% (model-dependent) |
+| Folding on/off (LoCoMo) | v0.1.x | 38.6% (no folding) vs 36.3% (folding); see LoCoMo below |
 
-Thinking mode was ablated on DeepSeek 262k single-hop. With reranking and answering thinking disabled, disabling extraction thinking as well measured 90.0% on the first run and 92% on a re-test, versus 93.0% with extraction thinking on — a −1~3pp swing inside the temperature-0.7 single-run noise band, so thinking mode was not a measurable contributor at these settings. The single-hop 93.2% headline (gpt-4o-mini) was measured with extraction thinking on; the current extractor disables thinking, and re-tests put the difference inside noise.
+Thinking mode was ablated on DeepSeek 262k single-hop under the `v0.1.x` configuration. With reranking and answering thinking disabled, disabling extraction thinking as well measured 90.0% on the first run and 92% on a re-test, versus 93.0% with extraction thinking on — a −1~3pp swing inside the temperature-0.7 single-run noise band.
 
-The single-hop 93.2% is the mean of five runs (93/93/93/94/93). One additional run (86%) was excluded because a mobile-hotspot connection dropped during store extraction and left the memory store incomplete; that run's raw output is still shipped in [`results/singlehop-262k/`](results/singlehop-262k/) for inspection, and re-extraction over a stable connection returned the 93–94% band.
+The `v0.1.x` single-hop 93.2% was the mean of five runs (93/93/93/94/93). One additional run (86%) was excluded because a mobile-hotspot connection dropped during store extraction and left the memory store incomplete; that run's raw output is still shipped in [`results/singlehop-262k/`](results/singlehop-262k/) for inspection.
 
 Single-hop baselines come from [MemoryAgentBench (arXiv:2507.05257)](https://arxiv.org/abs/2507.05257). Multi-hop baselines and CAR come from [CAR (arXiv:2606.01435)](https://arxiv.org/abs/2606.01435). Raw multi-hop and single-hop run outputs are included in [`results/`](results/) (see [`results/README.md`](results/README.md) for the verified numbers and provenance).
 
@@ -127,7 +129,9 @@ Single-hop baselines come from [MemoryAgentBench (arXiv:2507.05257)](https://arx
 
 LoCoMo uses the official F1 string-match metric and official QA prompt, with DeepSeek at temperature 0 and thinking disabled.
 
-| LoCoMo task (1,986 questions) | No folding (BM25 only) | Full config (folding + BM25 + vector + RRF) |
+> ⚠️ **These are `v0.1.x` numbers, not v0.2.0.** They were measured with the previous configuration: keep-latest folding and hybrid BM25 + vector + RRF retrieval. Under v0.2.0 the fold is P2 (verbatim duplicates only) and retrieval is BM25-only, and LoCoMo has **not been re-run** yet — so read the table as a reference point for the task boundary, not as a claim about the current release. A v0.2.0 re-run is the next measurement.
+
+| LoCoMo task (1,986 questions) | No folding (BM25 only) | Full config (v0.1.x: folding + BM25 + vector + RRF) |
 |---|---:|---:|
 | Multi-hop | 19.9% | 20.4% |
 | Single-hop | 28.3% | 30.1% |
@@ -203,7 +207,7 @@ The repository can build a memory store and answer questions on its own, without
 # Build a store from one or more documents (extraction + supersession/folding)
 python examples/build_store.py --doc document.txt --out memory.json
 
-# Ask a question (fold to latest → hybrid retrieval → rerank → answer)
+# Ask a question (P2 fold → BM25 retrieval → answer)
 python examples/answer.py --store memory.json --question "What is the current value of X?"
 
 # Multi-hop question (Self-Ask iteration)
