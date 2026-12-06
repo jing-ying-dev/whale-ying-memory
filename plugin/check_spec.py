@@ -112,13 +112,13 @@ def _record(workdir: Path, **overrides) -> DecisionRecord:
         corpus_type="technical-dialogue",
         numerator=12,
         denominator=40,
-        decided_by="小英",
+        decided_by="agent",
         decided_at="2026-12-05",
         stats_path=path,
         stats_sha256=sha,
         config_fingerprint=default_config().fingerprint(),
         review_after="2027-03-01",
-        approved_by="鲸鲸",
+        approved_by="reviewer",
     )
     return replace(base, **overrides)
 
@@ -159,32 +159,38 @@ def c1_quotable_gate() -> None:
 
 
 def c1_quotable_rate() -> None:
+    """三行：两行有原文可查（一行验过、一行验不过）、一行只有 chunk。
+
+    ⚠️ 为什么三行的 `等式` 必须**各不相同**（2026-12-07 修）：P2 折叠按
+    `(table, text or verbatim)` 去重，三行同内容会被折成 1 行，分母就没了 ——
+    这条检查的意图是「重建一致率的算法对不对」，不是「折叠去不去重」。
+    """
     rows = [
         {
             "table": "facts",
-            "等式": "Zebra quokka",
-            "quote": {"原文": "Zebra quokka"},
+            "等式": "Zebra quokka (a)",
+            "quote": {"原文": "Zebra quokka (a)"},
             "source_chunk_id": "c1",
             "抽取位置": 2,
             "_item_key": "fact:z1",
         },
         {
             "table": "facts",
-            "等式": "Zebra quokka",
-            "quote": {"原文": "Zebra quokka"},
+            "等式": "Zebra quokka (b)",
+            "quote": {"原文": "Zebra quokka (b)"},
             "source_chunk_id": "c2",
             "抽取位置": 2,
             "_item_key": "fact:z2",
         },
         {
             "table": "facts",
-            "等式": "Zebra quokka",
-            "quote": {"原文": "Zebra quokka"},
+            "等式": "Zebra quokka (c)",
+            "quote": {"原文": "Zebra quokka (c)"},
             "source_chunk_id": "c3",
             "_item_key": "fact:z3",
         },
     ]
-    texts = {"c1": "aaZebra quokka", "c2": "aaQQQbb"}
+    texts = {"c1": "aaZebra quokka (a)", "c2": "aaQQQbb"}
     stats = quotable_rate(MemoryStore(rows).folded(), texts)
     check(
         "C1 重建一致率：验过 ÷ 有原文可查 = 1/2",

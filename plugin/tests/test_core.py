@@ -18,7 +18,7 @@ from whale_memory.bm25 import BM25, tokenize  # noqa: E402
 from whale_memory.config import default_config  # noqa: E402
 from whale_memory.confirm import Candidate, ConfirmationLayer  # noqa: E402
 from whale_memory.fold import fold_latest  # noqa: E402
-from whale_memory.model import normalize, report  # noqa: E402
+from whale_memory.model import is_quotable, normalize, report  # noqa: E402
 from whale_memory.store import MemoryStore, quotable_rate  # noqa: E402
 
 FIX = ROOT / "tests" / "fixtures"
@@ -46,6 +46,29 @@ def test_normalize_char_span() -> None:
 def test_normalize_chunk_level() -> None:
     raw = {"table": "facts", "等式": "A is B", "quote": {"原文": "A is B."}, "source_chunk_id": "c9"}
     assert normalize(raw).source_span == {"level": "chunk", "chunk_id": "c9"}
+
+
+def test_negative_position_is_not_char_level() -> None:
+    """负偏移不许当 char 级（M3 复审 2026-12-07 第 7 条）。
+
+    反例：`抽取位置=-2, quote="a", text="ax"` ⇒ `text[-2:-1]=="a"`，旧写法会判「可引用」。
+    """
+    raw = {"table": "raw", "verbatim": "a", "text": "a", "source_chunk_id": "c1", "抽取位置": -2}
+    row = normalize(raw)
+    assert row.source_span["level"] != "char"
+    assert not is_quotable(row, {"c1": "ax"})
+
+
+def test_non_ascii_digit_position_does_not_crash() -> None:
+    """`"²".isdigit()` 为真但 `int("²")` 抛 ValueError —— 旧写法会崩，新写法降级。"""
+    raw = {"table": "raw", "verbatim": "a", "text": "a", "source_chunk_id": "c1", "抽取位置": "²"}
+    assert normalize(raw).source_span == {"level": "chunk", "chunk_id": "c1"}
+
+
+def test_position_beyond_text_is_not_quotable() -> None:
+    """越界偏移天然验不过 `text[start:end] == verbatim`（切片变短），保持 fail-closed。"""
+    raw = {"table": "raw", "verbatim": "a", "text": "a", "source_chunk_id": "c1", "抽取位置": 99}
+    assert not is_quotable(normalize(raw), {"c1": "ax"})
 
 
 def test_span_verification() -> None:
@@ -170,9 +193,9 @@ def test_decision_gate() -> None:
                                    ensure_ascii=False), encoding="utf-8")
         sha = hashlib.sha256(path.read_bytes()).hexdigest()
         record = decision_mod.DecisionRecord(
-            "technical", 12, 40, "小英", "2026-12-05", path, sha,
+            "technical", 12, 40, "agent", "2026-12-05", path, sha,
             config_fingerprint=default_config().fingerprint(),
-            review_after="2027-03-01", approved_by="鲸鲸",
+            review_after="2027-03-01", approved_by="reviewer",
         )
         assert decision_mod.extraction_allowed(record) is True
 

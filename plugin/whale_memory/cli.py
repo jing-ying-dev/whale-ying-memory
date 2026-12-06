@@ -121,7 +121,7 @@ def main(argv: list[str] | None = None) -> int:
     search.add_argument("--source-texts", help="chunk_id → 原文 的 JSON；给了才能验 char 级定位")
     search.set_defaults(func=_cmd_search)
 
-    quot = sub.add_parser("quotable", help="可引用率（接线前判据，鲸鲸 P823）")
+    quot = sub.add_parser("quotable", help="可引用率（接线前判据，评审 P823）")
     quot.add_argument("store")
     quot.add_argument("--source-texts")
     quot.set_defaults(func=_cmd_quotable)

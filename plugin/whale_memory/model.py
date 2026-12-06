@@ -40,9 +40,22 @@ def verbatim_of(raw: dict) -> str:
 
 
 def span_of(raw: dict, verbatim: str = "") -> dict:
+    """`抽取位置` → 字符级 span；**只认非负 ASCII 整数**，其余降级（fail-closed）。
+
+    ⚠️ 旧写法两个洞（2026-12-07 M3 复审第 7 条）：
+    ① 负偏移照收 —— `抽取位置=-2, quote="a", text="ax"` 时 `text[-2:-1]=="a"`，坏位置会**通过**引用闸门；
+    ② `"²".isdigit()` 为真、`int("²")` 抛 ValueError ⇒ 一个脏字段能把整条流水打崩。
+    坏位置降级到 chunk（有 chunk id 时）或 none，绝不当成「验过」。
+    """
     position = raw.get("抽取位置")
-    if isinstance(position, int) or (isinstance(position, str) and position.isdigit()):
+    start = None
+    if isinstance(position, bool):          # bool 是 int 的子类，True 会被当成 1
+        start = None
+    elif isinstance(position, int):
+        start = position
+    elif isinstance(position, str) and position.isascii() and position.isdigit():
         start = int(position)
+    if start is not None and start >= 0:
         return {"level": "char", "start": start, "end": start + len(verbatim)}
     chunk = raw.get("source_chunk_id")
     if chunk:

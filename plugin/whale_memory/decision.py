@@ -1,6 +1,6 @@
 """D1 / C3：抽取默认关；要开必须有 decision record ＋ 统计产物 ＋ sha256。
 
-v0.1 按鲸鲸 P821 加严：
+v0.1 按评审 P821 加严：
 - `config_fingerprint`：决定必须有**对象**——配置一改，旧记录失效；
 - `review_after`：语料会换，过复核期即视为无记录（回到默认关）；
 - `approved_by`：判定人 ≠ 启用人；为空时**允许但显式标 `self_approved`**（自测自批要看得见）。

@@ -1,8 +1,8 @@
 """BM25：CJK bigram ＋ ASCII 词，自实现（不依赖 rank_bm25）。
 
 ⚠️ 为什么自实现：参考实现的 `_tokenize` 只留 `a-z0-9_-/.`、长度 ≥3 ⇒ **中文整段被切空**，
-BM25 通道对中文整体失效（鲸鲸 P797 实测）。这里补 CJK bigram。
-⚠️ 报分必须带实现：手搓 BM25 与 rank_bm25 同参数能差 5pp（鲸鲸 P802），换库要重测、要写进报告。
+BM25 通道对中文整体失效（评审 P797 实测）。这里补 CJK bigram。
+⚠️ 报分必须带实现：手搓 BM25 与 rank_bm25 同参数能差 5pp（评审 P802），换库要重测、要写进报告。
 """
 
 from __future__ import annotations

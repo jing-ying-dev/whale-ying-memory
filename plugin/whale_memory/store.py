@@ -20,7 +20,7 @@ MULTI_FIELD_DEFAULT = False  # C2：默认不开
 
 
 def quotable_rate(rows: list[Row], source_texts: dict[str, str] | None = None) -> dict:
-    """两个数（鲸鲸 P824/P827）—— 但名字要说实话：**这是「重建一致率」，不是「位置正确率」**。
+    """两个数（评审 P824/P827）—— 但名字要说实话：**这是「重建一致率」，不是「位置正确率」**。
 
     为什么不能叫可验率：`抽取位置` 的唯一来源是 extractor 的 `find_offset(chunk_text, quote)`，
     而这里的校验又是 `text[start:end] == verbatim` —— 同一个 needle、同一段 text，**恒成立**。
