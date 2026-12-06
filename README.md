@@ -124,7 +124,7 @@ The `v0.1.x` single-hop 93.2% was the mean of five runs (93/93/93/94/93). One ad
 
 Single-hop baselines come from [MemoryAgentBench (arXiv:2507.05257)](https://arxiv.org/abs/2507.05257). Multi-hop baselines and CAR come from [CAR (arXiv:2606.01435)](https://arxiv.org/abs/2606.01435). Raw multi-hop and single-hop run outputs are included in [`results/`](results/) (see [`results/README.md`](results/README.md) for the verified numbers and provenance).
 
-<details>
+<details open>
 <summary><strong>LoCoMo results and what they show</strong></summary>
 
 LoCoMo uses the official F1 string-match metric and official QA prompt, with DeepSeek at temperature 0 and thinking disabled.
