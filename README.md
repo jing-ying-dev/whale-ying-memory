@@ -268,6 +268,10 @@ The system was developed and evaluated on a Windows 11 laptop with an Intel i5-1
 
 Read the longer [project story](docs/project-story.md) and the recorded [development cost](docs/development-cost.md).
 
+## Contributors
+
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) — including the **AI collaborator** (DeepSeek). GitHub's contributor sidebar only counts commit authors, so AI collaboration is recorded there instead.
+
 ## License
 
 [Apache-2.0](LICENSE)
