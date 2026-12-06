@@ -1,25 +1,31 @@
-# 贡献者 / Contributors
+# Contributors
 
-## 作者 / Author
+## Author
 
-- **Huang Jianying** ([@jing-ying-dev](https://github.com/jing-ying-dev)) —— 设计、实现、评测与文档。
+- **Huang Jianying** ([@jing-ying-dev](https://github.com/jing-ying-dev)) — design, implementation, evaluation, documentation.
 
-## AI 协作者 / AI collaborators
+## AI collaborators
 
-这个项目是「人 ＋ 模型」一起做出来的。模型不是被动工具：它们参与过设计讨论、代码与文档的起草与审阅，
-也在评测里当过基线。
+This project was built by a human and models working together. The models were not passive tools:
+they took part in design discussions and in drafting and reviewing code and documentation, and they
+served as baselines in the evaluation.
 
-- **DeepSeek**（`deepseek-chat` / `deepseek-flash`）—— 协作实现与文档；同时是本项目的主要评测基线模型。
+- **DeepSeek** (`deepseek-chat` / `deepseek-flash`) — collaborative implementation and documentation;
+  the primary baseline model in this project's evaluation.
 
-> GitHub 的 Contributors 页只统计**提交作者**（按 commit 的邮箱匹配），AI 协作者不会自动出现在那里 ——
-> 所以单独列在本文件里。
+> GitHub's contributor sidebar only counts commit authors whose email is linked to an account, so AI
+> collaborators do not appear there automatically. They are listed in this file instead.
 
-## 外部评审 / Outside review
+## Outside review
 
-- 多轮外部评审（记录里以 `P8xx` 编号引用）：字段形状、符号、判据口径的挑错与加严。
+- Multiple rounds of external review (referenced in the records as `P8xx`): catching and tightening
+  field shapes, signs, and evaluation criteria.
 
-## 贡献约定 / How to contribute
+## How to contribute
 
-- **报数字必须带三样**：折叠策略（`none` / `latest` / `P2`）· 折叠前还是折叠后 · 语料名；
-- **报检索分必须写实现**：k1 / b / 分词 / CJK 处理，否则分数不可比；
-- 改动门槛见各仓库的 `check_spec.py` 与 `docs/`；拿不准就先开 issue，把判据说清再动手。
+- **Any reported number must state three things**: folding policy (`none` / `latest` / `P2`), before
+  or after folding, and the corpus name.
+- **Any retrieval score must state its implementation**: k1 / b / tokenizer / CJK handling — otherwise
+  the score is not comparable.
+- Change gates live in each repository's `check_spec.py` and `docs/`. If unsure, open an issue and
+  state the criterion before changing code.
