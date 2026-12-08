@@ -116,7 +116,7 @@ The headline gains decompose into a few measured effects:
 | Self-Ask iteration on/off (mh_6k) | v0.1.x | 27% → 66% (+39pp) |
 | Answer model (single-hop 262k) | v0.1.x | gpt-4o-mini 93.2% ≈ DeepSeek 93.0% ≈ Qwen2.5-Coder 7B 92.0% |
 | Answer model (multi-hop 262k) | v0.1.x | DeepSeek 48.3% vs gpt-4o-mini 25.3% (model-dependent) |
-| Folding on/off (LoCoMo) | v0.1.x | 38.6% (no folding) vs 36.3% (folding); see LoCoMo below |
+| Folding on/off (LoCoMo) | v0.1.x | 38.6% (no folding) vs 36.3% (folding) — superseded by the v0.2.0 re-run below |
 
 Thinking mode was ablated on DeepSeek 262k single-hop under the `v0.1.x` configuration. With reranking and answering thinking disabled, disabling extraction thinking as well measured 90.0% on the first run and 92% on a re-test, versus 93.0% with extraction thinking on — a −1~3pp swing inside the temperature-0.7 single-run noise band.
 
@@ -129,18 +129,20 @@ Single-hop baselines come from [MemoryAgentBench (arXiv:2507.05257)](https://arx
 
 LoCoMo uses the official F1 string-match metric and official QA prompt, with DeepSeek at temperature 0 and thinking disabled.
 
-> ⚠️ **These are `v0.1.x` numbers, not v0.2.0.** They were measured with the previous configuration: keep-latest folding and hybrid BM25 + vector + RRF retrieval. Under v0.2.0 the fold is P2 (verbatim duplicates only) and retrieval is BM25-only, and LoCoMo has **not been re-run** yet — so read the table as a reference point for the task boundary, not as a claim about the current release. A v0.2.0 re-run is the next measurement.
+> **`v0.2.0` numbers, measured 2026-12-08 (n = 1,986, same questions on both sides).** Configuration: P2 fold (verbatim duplicates only), **BM25-only** retrieval, `deepseek-chat`, retrieval cut-off 10. Both columns are end-to-end pipelines measured under that single configuration; they differ only in what is stored (raw turns vs. the 4-table store). This is a whole-system calibration change, not a fold-only ablation — the fold, the retriever, the answer model and the cut-off all moved together, so the difference between the columns should not be attributed to folding alone. The `v0.1.x` figures in the ablation table above (38.6% / 36.3%) come from an earlier pipeline and are not directly comparable.
 
-| LoCoMo task (1,986 questions) | No folding (BM25 only) | Full config (v0.1.x: folding + BM25 + vector + RRF) |
-|---|---:|---:|
-| Multi-hop | 19.9% | 20.4% |
-| Single-hop | 28.3% | 30.1% |
-| Temporal | 13.9% | 15.3% |
-| Open-domain | 43.9% | 38.9% |
-| Adversarial / abstention | 53.4% | 50.4% |
-| **Overall F1** | **38.6%** | **36.3%** |
+| LoCoMo task | n | Zero-extraction (raw turns) | Pre-extraction (4-table + P2 fold) |
+|---|---:|---:|---:|
+| Multi-hop | 282 | 26.2% | 26.2% |
+| Temporal | 321 | 17.9% | **23.6%** |
+| Open-domain | 96 | 24.5% | 24.9% |
+| Single-hop | 841 | **50.3%** | 49.2% |
+| Adversarial / abstention | 446 | 83.4% | **86.8%** |
+| **Overall F1** | **1,986** | 47.8% | **49.1%** |
 
-These results identify a clear task boundary. The current fold is designed to answer **“what is true now?”** by retaining the latest value. LoCoMo often asks **“what happened before?”**, where removing superseded values loses useful history. Relative-time extraction is also the weakest current component at 13.9–15.3% F1. Historical-state retrieval and stronger temporal normalization are therefore direct development targets.
+On the conservative LLM judge (judge v2; the permissive v1 judge is not reported) the same two pipelines score **67.3%** (zero-extraction) and **65.8%** (pre-extraction): the two metrics disagree in sign, and both gaps are within sampling noise at this sample size. On conversational memory the structured pipeline is therefore **not measurably better**, while on the memory-agent benchmark it is (+14pp single-hop, +15pp multi-hop).
+
+Temporal questions remain the weakest category under both pipelines (17.9–23.6%), and they are the one category where pre-extraction is clearly ahead (+5.7pp). Note that the earlier explanation for the temporal gap — that keep-latest folding discards superseded values — no longer applies: the current fold (P2) keeps every row and only marks conflicts. Temporal normalisation and time-aware retrieval are therefore the direct development targets, not historical-state retention.
 
 Only the reported LoCoMo scores are cited here; the LoCoMo data is CC BY-NC 4.0 (non-commercial), so its data files are not redistributed in this repository.
 
