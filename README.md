@@ -79,6 +79,8 @@ For implementation details and terminology, see [ARCHITECTURE.md](ARCHITECTURE.m
 
 ## Benchmark results
 
+> **Two arms, two names — please read before quoting anything.** `Pre-extraction` means the four-table store plus folding; that is the pipeline this repository ships, and it is what every 262k number below measures. The lean arm (formerly called "zero-extraction") is **not** "no four tables": its rows are still the extractor's **verbatim assertion sentences** — what it drops is the structured fields (keys, relations, `invalidated_at`) and the folding, **not the extractor itself**. Only the LoCoMo comparison below has an arm with genuinely no extraction step, because there the corpus is raw dialogue turns. The lean arm's 262k numbers (77 single-hop / 33 multi-hop) live in the benchmark lab, not in this repository, since this repository ships only the structured pipeline.
+
 The metric is **substring exact match** on **MemoryAgentBench · Conflict_Resolution**. One configuration is reported as current: four-table extraction, **P2 folding** (verbatim duplicates only — versions stay in the store), **BM25-only retrieval**, and the benchmark's **query template** injected at answer time. Rows labelled `v0.1.x` were measured under the previous release's configuration (keep-latest folding, hybrid BM25 + vector + RRF, no query template) and are **not** comparable to the current rows — they are kept because the ablation and cross-model conclusions were drawn from them.
 
 **Prebuilt stores are shipped in [`stores/`](stores/)** — load them and run retrieval + answering directly, without re-running the expensive extraction stage. The stores' facts are extracted from the MemoryAgentBench dataset (MIT License, © 2026 Yuanzhe Hu); see [`stores/README.md`](stores/README.md) for provenance and extraction/retrieval timing.
@@ -131,7 +133,7 @@ LoCoMo uses the official F1 string-match metric and official QA prompt, with Dee
 
 > **`v0.2.0` numbers, measured 2026-12-08 (n = 1,986, same questions on both sides).** Configuration: P2 fold (verbatim duplicates only), **BM25-only** retrieval, `deepseek-chat`, retrieval cut-off 10. Both columns are end-to-end pipelines measured under that single configuration; they differ only in what is stored (raw turns vs. the 4-table store). This is a whole-system calibration change, not a fold-only ablation — the fold, the retriever, the answer model and the cut-off all moved together, so the difference between the columns should not be attributed to folding alone. The `v0.1.x` figures in the ablation table above (38.6% / 36.3%) come from an earlier pipeline and are not directly comparable.
 
-| LoCoMo task | n | Zero-extraction (raw turns) | Pre-extraction (4-table + P2 fold) |
+| LoCoMo task | n | Raw turns (no extraction step) | Pre-extraction (4-table + P2 fold) |
 |---|---:|---:|---:|
 | Multi-hop | 282 | 26.2% | 26.2% |
 | Temporal | 321 | 17.9% | **23.6%** |
@@ -140,7 +142,7 @@ LoCoMo uses the official F1 string-match metric and official QA prompt, with Dee
 | Adversarial / abstention | 446 | 83.4% | **86.8%** |
 | **Overall F1** | **1,986** | 47.8% | **49.1%** |
 
-On the conservative LLM judge (v2, ours) the same two pipelines score **67.3%** (zero-extraction) and **65.8%** (pre-extraction): the two metrics disagree in sign, and both gaps are within sampling noise at this sample size. On **judge v1** — the prompt published in DeferMem, appendix B.4.3, `gpt-4o-mini` at temperature 0, i.e. the instrument other LoCoMo reports use — they score **87.5%** and **87.1%**. The two rubrics differ by about 20 pp on identical answers, so a LoCoMo number is meaningless unless the judge is named; both judge scripts and their exact settings are published in the benchmark lab (`docs/judge-config-locomo.md`). On conversational memory the structured pipeline is therefore **not measurably better**, while on the memory-agent benchmark it is (+14pp single-hop, +15pp multi-hop).
+On the conservative LLM judge (v2, ours) the same two pipelines score **67.3%** (raw turns) and **65.8%** (pre-extraction): the two metrics disagree in sign, and both gaps are within sampling noise at this sample size. On **judge v1** — the prompt published in DeferMem, appendix B.4.3, `gpt-4o-mini` at temperature 0, i.e. the instrument other LoCoMo reports use — they score **87.5%** and **87.1%**. The two rubrics differ by about 20 pp on identical answers, so a LoCoMo number is meaningless unless the judge is named; both judge scripts and their exact settings are published in the benchmark lab (`docs/judge-config-locomo.md`). On conversational memory the structured pipeline is therefore **not measurably better**, while on the memory-agent benchmark it is (+14pp single-hop, +15pp multi-hop).
 
 Temporal questions remain the weakest category under both pipelines (17.9–23.6%), and they are the one category where pre-extraction is clearly ahead (+5.7pp). Note that the earlier explanation for the temporal gap — that keep-latest folding discards superseded values — no longer applies: the current fold (P2) keeps every row and only marks conflicts. Temporal normalisation and time-aware retrieval are therefore the direct development targets, not historical-state retention.
 
