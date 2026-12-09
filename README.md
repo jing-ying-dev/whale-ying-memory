@@ -85,7 +85,7 @@ For implementation details and terminology, see [ARCHITECTURE.md](ARCHITECTURE.m
 
 The metric is **substring exact match** on **MemoryAgentBench · Conflict_Resolution**. Rows labelled `v0.1.x` were measured under the previous release's configuration (keep-latest folding, hybrid BM25 + vector + RRF, no query template) and are **not** comparable to the current rows — they are kept because the ablation and cross-model conclusions were drawn from them.
 
-**Prebuilt stores are shipped in [`stores/`](stores/)** — load them and run retrieval + answering directly, without re-running the expensive extraction stage. The stores' facts are extracted from the MemoryAgentBench dataset (MIT License, © 2026 Yuanzhe Hu); see [`stores/README.md`](stores/README.md) for provenance and extraction/retrieval timing.
+**Why the v0.2.0 row is *lower* than the `v0.1.x` row (91% vs 93.2%) — a deliberate trade, not a regression.** v0.2.0 swaps keep-latest folding for verbatim-dedup folding and drops the hybrid BM25 + vector + RRF retriever for BM25-only, which costs ~2 pp on single-hop; what it buys is a much smaller pipeline plus a *documented* multi-hop gain from injecting the benchmark's query template (48% vs 24% without it). If you compare the two rows, compare them as two points on a cost/accuracy curve — and note that the v0.1.x single-hop figure is the mean of five runs (93/93/93/94/93), while the v0.2.0 rows are single runs.
 
 ### 262k context
 
@@ -103,7 +103,7 @@ Both arms are single runs over the same 100-question sets, temperature 0.7, `max
 | Single-hop | 64% — DeepSeek | **91% — deepseek-chat** | **+27pp** |
 | Multi-hop | 5.3% — DeepSeek | **48% — deepseek-chat** | **+43pp** |
 
-Direct full-context numbers come from the earlier answer-model setup (DeepSeek, thinking disabled). With n = 100 the gains carry roughly ±2pp of sampling noise.
+Direct full-context numbers come from the earlier answer-model setup (DeepSeek, thinking disabled). At n = 100 the binomial standard error is about ±3 pp, and these are **single runs at temperature 0.7** — cross-run variance is not reported here, so treat the gains as directional rather than exact.
 
 At 6k context (`v0.1.x` configuration), WhaleYing scored **98% single-hop** and **66% multi-hop substring match** (65% exact), both with DeepSeek and thinking disabled.
 
