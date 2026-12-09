@@ -79,20 +79,22 @@ For implementation details and terminology, see [ARCHITECTURE.md](ARCHITECTURE.m
 
 ## Benchmark results
 
-> **Two arms, two names — please read before quoting anything.** `Pre-extraction` means the four-table store plus folding; that is the pipeline this repository ships, and it is what every 262k number below measures. The lean arm (formerly called "zero-extraction") is **not** "no four tables": its rows are still the extractor's **verbatim assertion sentences** — what it drops is the structured fields (keys, relations, `invalidated_at`) and the folding, **not the extractor itself**. Only the LoCoMo comparison below has an arm with genuinely no extraction step, because there the corpus is raw dialogue turns. The lean arm's 262k numbers (77 single-hop / 33 multi-hop) live in the benchmark lab, not in this repository, since this repository ships only the structured pipeline.
+> **Default vs reported configuration — read this first.** The released plugin (`v0.9`, release `v0.2.0`) **defaults to pre-extraction OFF**: ingestion stores verbatim text only, retrieval is plain BM25 over that text, and extraction has to be switched on explicitly with a decision record (`plugin/README.md`, D1/C3). The numbers below are measured with **extraction ON**, because that is the configuration the 262k benchmark favours — and the extraction-off arm is reported beside it, so the cost of the default is visible rather than hidden. *The default is a product decision; the tables show what the switch buys and costs.*
 
-The metric is **substring exact match** on **MemoryAgentBench · Conflict_Resolution**. One configuration is reported as current: four-table extraction, **P2 folding** (verbatim duplicates only — versions stay in the store), **BM25-only retrieval**, and the benchmark's **query template** injected at answer time. Rows labelled `v0.1.x` were measured under the previous release's configuration (keep-latest folding, hybrid BM25 + vector + RRF, no query template) and are **not** comparable to the current rows — they are kept because the ablation and cross-model conclusions were drawn from them.
+> **Two arms, two names.** `Pre-extraction` = four-table store + P2 folding. `Raw retrieval` (formerly called "zero-extraction") is **not** "no four tables": on 262k its rows are still the extractor's **verbatim assertion sentences** — it drops the structured fields (keys, relations, `invalidated_at`) and the folding, **not the extractor**. Only the LoCoMo arm has genuinely no extraction step, because there the corpus is raw dialogue turns.
+
+The metric is **substring exact match** on **MemoryAgentBench · Conflict_Resolution**. Rows labelled `v0.1.x` were measured under the previous release's configuration (keep-latest folding, hybrid BM25 + vector + RRF, no query template) and are **not** comparable to the current rows — they are kept because the ablation and cross-model conclusions were drawn from them.
 
 **Prebuilt stores are shipped in [`stores/`](stores/)** — load them and run retrieval + answering directly, without re-running the expensive extraction stage. The stores' facts are extracted from the MemoryAgentBench dataset (MIT License, © 2026 Yuanzhe Hu); see [`stores/README.md`](stores/README.md) for provenance and extraction/retrieval timing.
 
 ### 262k context
 
-| Task | WhaleYing (v0.2.0) | Config | Answer model and runs | Reported comparison |
-|---|---:|---|---|---|
-| Single-hop | **91%** (91/100) | P2 fold · BM25-only · query template | deepseek-chat · n = 100 | GPT-4o 60 · BM25 56 · gpt-4o-mini 45 |
-| Multi-hop | **48%** (48/100) | P2 fold · BM25-only · query template | deepseek-chat · n = 100 | BM25 3 · HippoRAG-v2 5 · Mem0 2 · MemGPT 3 · CAR with gpt-4o 41 |
+| Task | Pre-extraction (v0.2.0) | Raw retrieval (v0.2.0) | Answer model · n | Reported comparison |
+|---|---:|---:|---|---|
+| Single-hop | **91%** (91/100) | 77% (77/100) | deepseek-chat · 100 | GPT-4o 60 · BM25 56 · gpt-4o-mini 45 |
+| Multi-hop | **48%** (48/100) | 33% (33/100) | deepseek-chat · 100 | BM25 3 · HippoRAG-v2 5 · Mem0 2 · MemGPT 3 · CAR with gpt-4o 41 |
 
-Both rows are single runs over the same 100-question sets (`tmp/单跳262k-deepseek-模板.py`, `tmp/多跳-模板-deepseek.py`), temperature 0.7 and `max_tokens` 100. **The query template is a hard prerequisite**: dropping it takes multi-hop to 24/100 with 52% abstention. The exact configuration (retrieval switches, template, folding) is written down in [`评测配置与数字-20261207.md`](https://github.com/jing-ying-dev/whale-ying-benchmark-lab/blob/main/docs/评测配置与数字-20261207.md); do not quote these numbers without stating that configuration.
+Both arms are single runs over the same 100-question sets, temperature 0.7, `max_tokens` 100, with the benchmark **query template** injected. **The template is a hard prerequisite for either arm**: dropping it takes multi-hop to 24/100 (extraction on) or 20/100 (raw), both with ~52% abstention. The answer model matters less than that — under the `v0.1.x` calibration gpt-4o-mini reached 91% single-hop and 51/50/54% multi-hop across three runs, against 91% / 48% for deepseek-chat under v0.2.0. The exact switch list (retrieval, template, folding, cut-off) is written down in [`评测配置与数字-20261207.md`](https://github.com/jing-ying-dev/whale-ying-benchmark-lab/blob/main/docs/评测配置与数字-20261207.md); do not quote these numbers without stating that configuration.
 
 ### Memory system vs. direct full-context reading
 
@@ -129,22 +131,22 @@ Single-hop baselines come from [MemoryAgentBench (arXiv:2507.05257)](https://arx
 <details open>
 <summary><strong>LoCoMo results and what they show</strong></summary>
 
-LoCoMo uses the official F1 string-match metric and official QA prompt, with DeepSeek at temperature 0 and thinking disabled.
+LoCoMo uses the official F1 string-match metric and the official QA prompt. Every row below is an end-to-end run over the same **1,986 questions**; only the answer model and what is stored change.
 
-> **`v0.2.0` numbers, measured 2026-12-08 (n = 1,986, same questions on both sides).** Configuration: P2 fold (verbatim duplicates only), **BM25-only** retrieval, `deepseek-chat`, retrieval cut-off 10. Both columns are end-to-end pipelines measured under that single configuration; they differ only in what is stored (raw turns vs. the 4-table store). This is a whole-system calibration change, not a fold-only ablation — the fold, the retriever, the answer model and the cut-off all moved together, so the difference between the columns should not be attributed to folding alone. The `v0.1.x` figures in the ablation table above (38.6% / 36.3%) come from an earlier pipeline and are not directly comparable.
+| Answer model | Arm | token-F1 | judge v1 (DeferMem B.4.3) | judge v2 (ours) |
+|---|---|---:|---:|---:|
+| **gpt-4o-mini** (LoCoMo's official answer model) | Raw turns (no extraction) | 0.4433 | **0.8998** | **0.6360** |
+| **gpt-4o-mini** (LoCoMo's official answer model) | Pre-extraction (4-table + P2 fold) | 0.4424 | 0.8787 | 0.6098 |
+| deepseek-chat | Raw turns | 0.4781 | 0.8751 | 0.6732 |
+| deepseek-chat | Pre-extraction | **0.4906** | 0.8711 | 0.6576 |
+| `v0.1.x` (gpt-4o-mini, old calibration) | No folding | 0.4544 | 0.8922 | 0.6546 |
+| `v0.1.x` (gpt-4o-mini, old calibration) | Full config | 0.4519 | 0.8927 | 0.6234 |
 
-| LoCoMo task | n | Raw turns (no extraction step) | Pre-extraction (4-table + P2 fold) |
-|---|---:|---:|---:|
-| Multi-hop | 282 | 26.2% | 26.2% |
-| Temporal | 321 | 17.9% | **23.6%** |
-| Open-domain | 96 | 24.5% | 24.9% |
-| Single-hop | 841 | **50.3%** | 49.2% |
-| Adversarial / abstention | 446 | 83.4% | **86.8%** |
-| **Overall F1** | **1,986** | 47.8% | **49.1%** |
+Per-category token-F1, deepseek-chat (pre / raw): multi-hop 26.2 / 26.2, temporal 23.6 / 17.9, open-domain 24.9 / 24.5, single-hop 49.2 / 50.3, adversarial 86.8 / 83.4. With gpt-4o-mini the same categories read 21.7 / 21.7, 5.1 / 9.5, 12.9 / 13.4, 44.5 / 46.2, 93.1 / 86.8 — the answer model moves category scores by far more than the storage arm does.
 
-On the conservative LLM judge (v2, ours) the same two pipelines score **67.3%** (raw turns) and **65.8%** (pre-extraction): the two metrics disagree in sign, and both gaps are within sampling noise at this sample size. On **judge v1** — the prompt published in DeferMem, appendix B.4.3, `gpt-4o-mini` at temperature 0, i.e. the instrument other LoCoMo reports use — they score **87.5%** and **87.1%**. The two rubrics differ by about 20 pp on identical answers, so a LoCoMo number is meaningless unless the judge is named; both judge scripts and their exact settings are published in the benchmark lab (`docs/judge-config-locomo.md`). On conversational memory the structured pipeline is therefore **not measurably better**, while on the memory-agent benchmark it is (+14pp single-hop, +15pp multi-hop).
+**Read the table with the judge named.** The two rubrics differ by ~20 points on *identical* answers, which is larger than any architecture difference here, so a LoCoMo number without its judge is meaningless. Both judges are published with their exact prompts and a one-command reproduction in the benchmark lab (`docs/judge-config-locomo.md`); judge v1 is the external anchor (the prompt published in DeferMem, appendix B.4.3), judge v2 is our stricter reading (same task, tighter time clause, plus a mechanical rule forcing WRONG when a non-empty gold is answered with a bare abstention).
 
-Temporal questions remain the weakest category under both pipelines (17.9–23.6%), and they are the one category where pre-extraction is clearly ahead (+5.7pp). Note that the earlier explanation for the temporal gap — that keep-latest folding discards superseded values — no longer applies: the current fold (P2) keeps every row and only marks conflicts. Temporal normalisation and time-aware retrieval are therefore the direct development targets, not historical-state retention.
+**What the numbers say.** Under LoCoMo's official answer model (gpt-4o-mini) the raw-retrieval arm is ahead on all three metrics (+0.001 F1, +2.1 pp judge v1, +2.6 pp judge v2); under deepseek-chat pre-extraction wins token-F1 by 1.3 pp but trails both judges. In neither pairing is the gap outside sampling noise at n = 1,986. On conversational memory, therefore, the structured pipeline is **not measurably better** — while on the 262k fact benchmark it is (+14 pp single-hop, +15 pp multi-hop). The earlier, fold-based explanation for the temporal gap no longer applies (P2 keeps every row and only marks conflicts), so temporal remains the weak category for *both* arms: normalisation and time-aware retrieval are the direct targets, not historical-state retention.
 
 Only the reported LoCoMo scores are cited here; the LoCoMo data is CC BY-NC 4.0 (non-commercial), so its data files are not redistributed in this repository.
 
