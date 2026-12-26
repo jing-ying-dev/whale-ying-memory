@@ -92,13 +92,13 @@ def test_missing_verbatim_is_problem() -> None:
 
 
 def test_fold_latest() -> None:
-    """P2（2026-12-06）：只去逐字重复；同键多值都留并标 conflict；invalidated_at 不再删行。"""
+    """P2（2026-12-06）：按表名和正文签名去重；同键多值都留并标 conflict；invalidated_at 不再删行。"""
     def row(version: int, eq: str = "A is B", invalidated=None):
         return normalize({"table": "facts", "等式": eq, "quote": {"原文": eq + "."},
                           "source_chunk_id": "c", "_item_key": "fact:a", "_version": version,
                           "invalidated_at": invalidated})
 
-    # ① 逐字重复（同内容）只留最新一份
+    # ① 表名和正文签名相同只留最新一份
     folded = fold_latest([row(1), row(2)])
     assert len(folded) == 1 and folded[0].version == 2
     # ② 带着 invalidated_at 的行**不再被丢**（旧版在这里会删）

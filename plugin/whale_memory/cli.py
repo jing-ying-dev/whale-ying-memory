@@ -1,11 +1,4 @@
-"""CLI：ingest / search / gate。
-
-    py -3 -m whale_memory ingest <store.json>
-    py -3 -m whale_memory search <store.json> "Dianetics author" --k 5
-    py -3 -m whale_memory quotable <store.json> [--source-texts chunks.json]
-      # 退出码：0 过 / 1 不合格 / 2 未就绪（分母为空）
-    py -3 -m whale_memory gate <decision.json>
-"""
+"""Offline commands for the prepared-row retrieval plugin."""
 
 from __future__ import annotations
 
@@ -59,10 +52,7 @@ def _cmd_search(args: argparse.Namespace) -> int:
 
 
 def _cmd_quotable(args: argparse.Namespace) -> int:
-    """退出码：0 过 / 1 不合格（有原文但可验率 < 下限）/ 2 未就绪（分母为空）。
-
-    CI 要**显式允许 2**、把 1 当红灯 —— 否则接线前天天红，红灯就没人看了。
-    """
+    """Report coverage separately from consistency among checkable rows."""
     store = MemoryStore(_load_rows(args.store))
     texts = None
     if args.source_texts:
@@ -106,28 +96,58 @@ def _cmd_gate(args: argparse.Namespace) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="whale_memory", description="记忆插件 v0（默认纯 BM25）")
+    parser = argparse.ArgumentParser(
+        prog="whale_memory",
+        description="Search prepared evidence rows offline. No extraction or model calls.",
+    )
     sub = parser.add_subparsers(dest="command", required=True)
+    store_help = 'UTF-8 JSON array of rows or an object with a "rows" array'
+    source_help = "UTF-8 JSON object mapping chunk IDs to original text for quote checks"
 
-    ingest = sub.add_parser("ingest")
-    ingest.add_argument("store")
+    ingest = sub.add_parser(
+        "ingest",
+        help="inspect prepared rows in memory",
+        description="Check prepared rows and report folding counts. No text extraction or writes.",
+        epilog="Exit 0 with no hard failures (warnings allowed), 1 on hard failures.",
+    )
+    ingest.add_argument("store", help=store_help)
     ingest.set_defaults(func=_cmd_ingest)
 
-    search = sub.add_parser("search")
-    search.add_argument("store")
-    search.add_argument("query")
-    search.add_argument("--k", type=int, default=5)
-    search.add_argument("--multi-field", action="store_true", help="多字段 BM25（默认关，C2）")
-    search.add_argument("--source-texts", help="chunk_id → 原文 的 JSON；给了才能验 char 级定位")
+    search = sub.add_parser(
+        "search",
+        help="rank rows by BM25 and show verified previews or hints",
+        description="Search folded rows. Only exact character matches against supplied sources "
+                    "can produce quote previews. Without sources, results contain hints only.",
+        epilog="Exit 0 for any returned rows, including zero scores, or 1 for no rows.",
+    )
+    search.add_argument("store", help=store_help)
+    search.add_argument("query", help="lexical search terms")
+    search.add_argument("--k", type=int, default=5, help="maximum hits (default 5)")
+    search.add_argument("--multi-field", action="store_true",
+                        help="weight subject and body scores 3 to 1 (default off)")
+    search.add_argument("--source-texts", help=source_help)
     search.set_defaults(func=_cmd_search)
 
-    quot = sub.add_parser("quotable", help="可引用率（接线前判据，评审 P823）")
-    quot.add_argument("store")
-    quot.add_argument("--source-texts")
+    quot = sub.add_parser(
+        "quotable",
+        help="measure source coverage and replay consistency",
+        description="Compare saved quotes with character spans in the original text. "
+                    "Coverage counts checkable rows. Consistency scores only those rows.",
+        epilog=f"Exit 0 at or above {REPLAY_MIN:.0%} consistency, 1 below, "
+               "2 if no rows can be checked.",
+    )
+    quot.add_argument("store", help=store_help)
+    quot.add_argument("--source-texts", help=source_help)
     quot.set_defaults(func=_cmd_quotable)
 
-    gate_parser = sub.add_parser("gate")
-    gate_parser.add_argument("decision", nargs="?")
+    gate_parser = sub.add_parser(
+        "gate",
+        help="check an extraction decision (default off)",
+        description="Evaluate a decision record without running extraction.",
+        epilog="Exit 0 both when no record is supplied (off) and when approved. "
+               "A rejected record (DecisionError) exits 2.",
+    )
+    gate_parser.add_argument("decision", nargs="?", help="optional JSON decision record")
     gate_parser.set_defaults(func=_cmd_gate)
 
     args = parser.parse_args(argv)

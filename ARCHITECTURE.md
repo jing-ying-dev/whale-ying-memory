@@ -1,60 +1,64 @@
-## Architecture
+# How retrieval works
 
-WhaleYing Memory is a long-term memory system for AI agents. It turns conversations or long documents into structured records, resolves superseded values, retrieves relevant evidence, and supplies that evidence to an LLM for answering.
+A caller supplies a question and chooses which records to search. The output can be a
+source locator, a verified excerpt or a model-generated answer. The caller controls
+when retrieval runs, persistent storage, retention and session handoff.
 
-### 1. Extraction and data model
+## What the four tables add
 
-The extractor uses an LLM to produce four tables:
+The [extractor](extractor/) organizes documents into rows. The public field names
+are part of the stored JSON format. Changing their spelling breaks old stores.
 
-| Table | Contents |
-|---|---|
-| `facts` | Declarative assertions, such as “X is Y” |
-| `cards` | Event records describing what happened |
-| `metrics` | Measurements with values and units |
-| `identities` | Records identifying entities |
+| Table | What a row describes | Subject used by the adapter | Searchable body |
+|---|---|---|---|
+| `facts` | Assertion | `左值指标名` | `等式` |
+| `metrics` | Measurement | `指标名` | Metric name and value |
+| `cards` | Event | `action` | Action and result |
+| `identities` | Entity | `名称` or `完整原文写法` | Empty |
 
-Extraction includes deterministic validation. Each quotation must be a substring of the original text.
+A row can help at three stages. Its fields influence ranking, its version metadata
+influences which rows compete, and its rendered evidence influences what the reader
+sees. Changing all three together only measures their combined effect.
 
-### 2. Supersession and fold
+### Start with text
 
-When there are multiple versions for the same subject, the supersession mechanism orders them by sequence number. Older values are marked invalid with `invalidated_at`; the **fold** operation retains the latest version.
+[The offline example](examples/offline_retrieval.py) skips extraction. It takes one
+nonblank line per `raw` row, searches with the [plugin](plugin/README.md) and supplies
+the source text for verification. A positive score selects a candidate. Before
+quoting, check that the exact source slice matches. The end offset is exclusive.
+A locator alone cannot justify a quotation. Even a perfect match may describe
+an outdated fact, another entity or an unreliable source.
 
-This gives conflict resolution an explicit notion of which value supersedes another, rather than treating retrieved text chunks as equally current.
+## Record views
 
-### 3. Retrieval
+Keep the complete store. A query-time view can omit evidence needed for history,
+so record which view was used.
 
-The retriever combines:
+| Entry point | Policy | What a reader can lose |
+|---|---|---|
+| [Standalone adapter](memory/whale_ying.py) | For keyed facts and metrics, discard rows with a non-null `invalidated_at`, then keep the highest `_version` per key. A tie goes to the later row. | Earlier values and any valid rows marked obsolete by mistake. |
+| [Plugin with folding enabled](plugin/whale_memory/fold.py) | P2 keeps one highest-version row per table and rendered text signature. It flags surviving alternatives for keyed facts and metrics. | Different source quotations or subjects can have the same signature. |
+| [Example](examples/offline_retrieval.py) | Select `raw` explicitly and disable folding. | A limited result window can still hide relevant rows. |
 
-- Multi-field BM25 retrieval.
-- Vector retrieval using `all-MiniLM-L6-v2`.
-- Reciprocal Rank Fusion (RRF) to combine rankings.
+The adapter removes deletion markers and cards whose serialized content contains a
+deleted object as a case-insensitive substring. The plugin has its own card matching
+rules. P2 can retain invalidated records. A conflict flag does not identify the
+right value for a particular date.
 
-The system folds superseded records to select current values during retrieval. Database-wide vectors are built once and cached; the reported retrieval speedup from caching was approximately 1,340× in the measured test.
+## Model-backed path
 
-### 4. Multi-hop answering
+1. [Ingest](whaleying/standalone.py) splits the document and invokes extraction. Save
+   to a fresh file. Inspect the row count and a few source locations before reuse.
+   If no rows are extracted, the CLI exits 1 and leaves the output path untouched.
+2. The adapter folds rows and combines BM25 scores with a 3 to 1 subject-to-body
+   weight. It can also encode text with `all-MiniLM-L6-v2` and combine rankings by
+   reciprocal rank fusion. If the dense path fails, it can continue with BM25.
+3. A listwise model reranker selects and reorders evidence. The answer model sees
+   the selected records. The optional `--iterative` path may issue further calls.
+   Verify quotations separately when using these model-backed paths.
 
-For multi-hop questions, the iterative answerer uses a Self-Ask-style process:
+The plugin defaults to the four structured tables with folding enabled and
+single-field BM25. It needs no model for local retrieval. The Lab demo has its own
+pipeline and data. See the [store inventory](stores/README.md) before comparing runs.
 
-1. Split the question into single-hop subquestions.
-2. Retrieve evidence for each hop.
-3. Assemble an evidence chain and produce the final answer.
-
-`WHALE_YING_ITERATIVE` switches iterative answering on or off. The default is single-hop answering.
-
-## Glossary
-
-| Term | Meaning |
-|---|---|
-| **BM25** | A text-retrieval method used here across multiple fields. |
-| **cards** | The table of event records: what happened. |
-| **Extractor** | The component that converts conversations or long documents into the four structured tables. |
-| **facts** | The table of declarative assertions, such as “X is Y.” |
-| **fold** | The operation that retains the latest version in a supersession chain. |
-| **identities** | The table recording who entities are. |
-| **`invalidated_at`** | The field used to mark an older, superseded value as invalid. |
-| **metrics** | The table of measurements with values and units. |
-| **Multi-hop** | Answering that requires a chain of intermediate questions or evidence rather than one retrieval step. |
-| **RRF** | Reciprocal Rank Fusion, used to combine the BM25 and vector retrieval rankings. |
-| **Self-Ask** | An approach that breaks a question into subquestions; WhaleYing Memory retrieves evidence hop by hop before answering. |
-| **Supersession** | The versioning mechanism that orders values for the same subject, invalidates older values, and identifies the latest one. |
-| **Vector retrieval** | Retrieval using vectors generated with `all-MiniLM-L6-v2`; database-wide vectors are cached. |
+[Back to the guide](README.md) · [中文入口](README.zh-CN.md) · [Archived architecture](https://github.com/jing-ying-dev/whale-ying-memory/blob/26f3ab49b32aaed27af8be80a0a6c9c79629a5c6/ARCHITECTURE.md)

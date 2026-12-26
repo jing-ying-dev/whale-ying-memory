@@ -1,17 +1,10 @@
 # -*- coding: utf-8 -*-
-"""
-whale_ying — a thin adapter connecting the memory system (extractor) to MemoryAgentBench.
+"""Retrieval adapter for the standalone CLI and MemoryAgentBench.
 
-1. memorize: accumulate chunks fed in by the benchmark, then hand them to the extractor
-   concurrently (extract()) on the first query (chunks are independent and can run in
-   parallel; previously they were processed serially).
-2. query: fold to the latest values (_fold_latest), BM25 + vector + RRF hybrid retrieval,
-   then LLM reranking (RankGPT-style listwise, following sunnweiwei/RankGPT's
-   permutation_pipeline), which is fed into the prompt for gpt-4o-mini to answer.
-3. No smuggling: no translation / fallback / rerank-beyond-rerank.
-
-memory_construction_time semantics: changed from "retrieval time" to "cumulative extraction time".
-"""
+Accumulate chunks for extraction, then build a current-value view at query time.
+Rank with BM25 and optional dense retrieval, rerank and answer. The listwise
+reranker follows RankGPT's permutation approach (sunnweiwei/RankGPT).
+memory_construction_time records cumulative extraction time."""
 
 import json
 import os
@@ -171,8 +164,6 @@ def initialize_our_agent(agent, agent_config=None):
     agent._pending_chunks = []   # concurrent extraction: accumulate first, extract later
     agent._extract_time = 0.0    # cumulative extraction time (memorize phase)
     agent._n_chunks = 0
-    agent._bm25 = None
-    agent._bm25_texts = None
     agent._emb_model = None
     agent._emb_failed = False    # if the vector model fails to load, permanently fall back to BM25-only
     agent._retr_cache = None     # retrieval cache: BM25 index + whole-library vectors built once (avoids re-encoding the whole library per question)
@@ -221,17 +212,13 @@ def _subject_body(row):
     return (str(row.get("名称") or row.get("完整原文写法") or ""), "")
 
 
-def _build_retrieval_cache(agent, rows):
-    """Build the retrieval cache (BM25 index + whole-library vectors) once; each
-    subsequent question only computes the query side. Previously the whole library
-    was re-encoded per question (16k rows, ~60s), which dominated rerun time
-    (build the index once, query many times, as with FAISS)."""
+def _build_retrieval_cache(agent, rows, *, fields=None):
+    """Build both indexes from the same ordered snapshot of searchable text."""
     from rank_bm25 import BM25Okapi
-    subj_strs, body_strs = [], []
-    for r in rows:
-        s, b = _subject_body(r)
-        subj_strs.append(s)
-        body_strs.append(b)
+    if fields is None:
+        fields = tuple(_subject_body(r) for r in rows)
+    subj_strs = [subject for subject, _ in fields]
+    body_strs = [body for _, body in fields]
     subj_tok = [_tokenize(s) for s in subj_strs]
     body_tok = [_tokenize(b) for b in body_strs]
     subjects = [st or bt for st, bt in zip(subj_tok, body_tok)]
@@ -251,7 +238,7 @@ def _build_retrieval_cache(agent, rows):
             print("[whale_ying] vector model failed, fallback to BM25-only: %s" % e,
                   file=sys.stderr)
             agent._emb_failed = True
-    agent._retr_cache = {"n": len(rows), "bm25_s": bm25_s, "bm25_b": bm25_b, "ce": ce}
+    agent._retr_cache = {"n": len(rows), "fields": fields, "bm25_s": bm25_s, "bm25_b": bm25_b, "ce": ce}
     return agent._retr_cache
 
 
@@ -260,8 +247,11 @@ def _hybrid_retrieve(agent, message, rows):
     + vector + RRF. The BM25 index and whole-library vectors are built once (cached
     and reused); each question only computes the query encoding + dot product."""
     cache = agent._retr_cache
-    if cache is None or cache.get("n") != len(rows):
-        cache = _build_retrieval_cache(agent, rows)
+    # Row positions determine which record receives each score. The same list
+    # can change in place, and a fresh list may contain identical indexed text.
+    fields = tuple(_subject_body(r) for r in rows)
+    if cache is None or cache.get("fields") != fields:
+        cache = _build_retrieval_cache(agent, rows, fields=fields)
     n = cache["n"]
     bm25_s, bm25_b, ce = cache["bm25_s"], cache["bm25_b"], cache["ce"]
     q = _tokenize(message)
@@ -362,68 +352,6 @@ def _llm_rerank(agent, query, rows):
     except Exception as e:  # noqa: BLE001
         print("[whale_ying] rerank failed, keep original order: %s" % e, file=sys.stderr)
         return list(rows)
-
-
-# ---------------------------------------------------------------- post-retrieval assembly (CAR-style: extract candidates -> deterministically pick latest)
-
-CANDIDATE_PROMPT = """You are given retrieved items from a knowledge pool. Each item has a FRESHNESS marker (the prefix integer) — higher marker = newer version.
-
-Your job: identify EVERY item that DIRECTLY answers the question, and extract the answer entity from each.
-
-Do NOT compare freshness markers. Do NOT pick a "best" one. Include ALL items that match.
-
-Rules:
-1. An item directly answers the question only if BOTH its subject AND its predicate exactly match what the question asks about. The predicate noun used in the question (e.g., "spouse", "sport", "profession", "religion") must be the same noun used in the item. Related-but-different predicates do NOT match.
-2. The subject named in the question must appear verbatim in the matching item. A different entity with a similar name does NOT match.
-3. If a subject has multiple conflicting values (e.g., the same person with two different values at different freshness markers), INCLUDE BOTH as separate candidates. Do not pick.
-4. If no item answers the question, return an empty list.
-5. Copy the item's text verbatim into `fact_text`.
-
-Question: {question}
-
-Items:
-{pool}
-
-Return ONLY valid JSON: {"candidates": [{"serial": <int>, "fact_text": "<verbatim>", "answer_entity": "<extracted>"}, ...]}"""
-
-
-def _format_pool(rows):
-    """Format the top-K rows into a knowledge pool of "index. equation" (index = _version, i.e. insertion order ~= benchmark serial)."""
-    lines = []
-    for r in rows:
-        serial = r.get("_version") if isinstance(r.get("_version"), int) else 0
-        text = str(r.get("等式") or r.get("左值指标名") or "").strip()
-        lines.append("%d. %s" % (serial, text))
-    return "\n".join(lines)
-
-
-def _extract_candidates(agent, query, rows):
-    """LLM candidate extraction: find only semantic matches, don't pick a winner (per CAR CANDIDATE_PROMPT). Returns (candidates, in_tok, out_tok)."""
-    pool = _format_pool(rows)
-    try:
-        resp = agent._create_oai_client().chat.completions.create(
-            model=agent.model,
-            response_format={"type": "json_object"},
-            temperature=0.0,
-            messages=[{"role": "user",
-                       "content": CANDIDATE_PROMPT.replace("{question}", query).replace("{pool}", pool)}],
-        )
-        raw = resp.choices[0].message.content or "{}"
-        candidates = json.loads(raw).get("candidates", [])
-        in_tok = resp.usage.prompt_tokens
-        out_tok = resp.usage.completion_tokens
-    except Exception:  # noqa: BLE001 — parse/call failure returns empty, handled by the fallback
-        return [], 0, 0
-    out = [c for c in candidates if isinstance(c, dict) and c.get("answer_entity")]
-    return out, in_tok, out_tok
-
-
-def _freshness_pick(candidates):
-    """Deterministically "pick the latest": the largest serial wins (per CAR max(candidates, key=serial))."""
-    if not candidates:
-        return ""
-    chosen = max(candidates, key=lambda c: c.get("serial") if isinstance(c.get("serial"), int) else 0)
-    return str(chosen.get("answer_entity") or "").strip()
 
 
 def _direct_answer(agent, message, final_rows, chain=None):
