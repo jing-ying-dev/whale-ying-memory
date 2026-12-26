@@ -1,16 +1,9 @@
-"""折叠 = **只去逐字重复**，不按版本/时间删行（P2，2026-12-06 维护者拍）。
+"""P2 filtering for the plugin.
 
-⚠️ 语义变更（旧版是「按时间有效性折叠取最新、invalidated_at 非空就丢」）：
-旧策略在事实冲突语料上会**系统性删掉真值** —— 实测同一份 262k store：折叠后金标在库
-90/100，不折叠 100/100，而覆盖@10 两者都是 15 ⇒ 删行零收益、白丢 10% 金标
-（流水 1205-25 / 1206-4 / 1206-5，脚本 `tmp\fold_policy_ab.py`）。
-
-现做法与 VersionRAG（arXiv 2510.08109）/ bitemporal 一致：
-**版本留在库里（存储层不做真值判断），判真、判新放到检索与作答侧。**
-
-- 逐字重复（同 table + 同 verbatim + 同 text）只保留 `version` 最新的一份；
-- 同键多值**不删**，只标 `conflict = True`，让下游知道这条有争议；
-- cards / identities 与 facts 一样只去重复（它们不是「同一事实的多个版本」，本来就没折叠）。
+Apply explicit card deletions first. Keep the highest version for each
+(table, rendered text) signature. Different sources may share a signature.
+For keyed facts and metrics, mark surviving alternatives as conflicts.
+This view does not resolve which version is true at a given time.
 """
 
 from __future__ import annotations
@@ -24,13 +17,7 @@ FOLDED_TABLES = ("facts", "metrics")   # 只用于「同键多值 → 标 confli
 
 
 def _sig(row: Row) -> tuple[str, str]:
-    """内容指纹：同内容才算重复。
-
-    ⚠️ 用 `text or verbatim or payload["text"]`，与 `our_system._row_sig` 同口径：
-    facts 取 `等式`、raw 取原文（raw 的 `text_of` 是空串，必须回落到 `verbatim`；
-    只有裸 `text` 字段的 raw 行再回落到 payload）——**不把 quote 原文算进指纹**（那是出处）。
-    2026-12-06 M3 审查抓到的分叉：只有 `text` 的 raw 行，旧写法在插件侧得到空串（全塌成一行）。
-    """
+    """Use the displayed body, falling back to source text for raw rows."""
     return (row.table, row.text or row.verbatim or str(row.payload.get("text") or ""))
 
 

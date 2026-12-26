@@ -6,8 +6,6 @@ would want to trust before running the extractor on their own data:
 schema/rules consistency, chunk splitting, quote-substring enforcement, and the
 end-to-end assertion list coverage.
 """
-import json
-import os
 import sys
 import unittest
 from pathlib import Path
