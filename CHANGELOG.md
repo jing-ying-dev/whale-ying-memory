@@ -1,6 +1,6 @@
-# Changes under review
+# Changelog
 
-## Unreleased
+## 0.3.0
 
 - Added a [local retrieval example](examples/offline_retrieval.py), English and
   Chinese guides, and plugin CLI checks. The plugin retains its existing JSON
@@ -14,8 +14,8 @@
   `_freshness_pick`), their prompt and unused cache slots. The active listwise
   reranker, schema, model defaults and folding policies remain in place.
 - Corrected the archived v0.2.0 citation using its [Zenodo record](https://zenodo.org/records/24900535).
-  The Python distribution uses the development version `0.3.0rc1`. The separate
-  retrieval plugin retains its own v0.1.0 API version.
+  The Python distribution advances to 0.3.0. The retrieval plugin retains
+  its independent v0.1.0 API version.
 - Bundled the retrieval adapter, extractor and runtime JSON files with the CLI
   wheel. The checkout reads `.env` before selecting the answer model.
 - The CLI now exits 1 on zero extracted rows, an empty store or a blank
