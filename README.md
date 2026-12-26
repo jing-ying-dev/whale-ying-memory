@@ -4,9 +4,9 @@
 
 **Find evidence in long notes and inspect the source behind each hit.** WhaleYing provides a text retrieval path and a structured path for facts, events, measurements and entities. The application decides when to search, what to persist and how to carry context across sessions.
 
-[Archived Memory v0.2.0](https://zenodo.org/records/24900535) · [All versions](https://doi.org/10.5281/zenodo.24402954)
+[Memory v0.3.0 archive](https://zenodo.org/records/25657772) · [Previous v0.2.0 archive](https://zenodo.org/records/24900535) · [All versions](https://doi.org/10.5281/zenodo.24402954)
 
-[Download the source](https://github.com/jing-ying-dev/whale-ying-memory/archive/refs/heads/main.zip), unzip it and open a terminal in the folder containing `README.md`. The commands below target the source tree. The archive above identifies the published release.
+[Download the source](https://github.com/jing-ying-dev/whale-ying-memory/archive/refs/heads/main.zip), unzip it and open a terminal in the folder containing `README.md`. The commands below work with the v0.3.0 source archive or the current checkout.
 
 ## Quick start
 

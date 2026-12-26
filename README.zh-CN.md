@@ -4,9 +4,9 @@
 
 **从长篇记录中检索证据，回到原文核对出处。** 可以直接检索文本，也可以先将材料整理成事实、事件、度量、实体四张表。什么时候发起检索、哪些内容长期保存、跨会话如何延续，由接入方决定。
 
-[Memory v0.2.0 归档](https://zenodo.org/records/24900535) · [所有版本](https://doi.org/10.5281/zenodo.24402954)
+[Memory v0.3.0 归档](https://zenodo.org/records/25657772) · [上版 v0.2.0 归档](https://zenodo.org/records/24900535) · [所有版本](https://doi.org/10.5281/zenodo.24402954)
 
-首次使用请[下载源码](https://github.com/jing-ying-dev/whale-ying-memory/archive/refs/heads/main.zip)并解压，在含 `README.md` 的目录打开终端。归档链接指向已发布版本，以下命令对应当前源码。
+首次使用请[下载源码](https://github.com/jing-ying-dev/whale-ying-memory/archive/refs/heads/main.zip)并解压，在含 `README.md` 的目录打开终端。以下命令可在 v0.3.0 归档或当前源码中运行。
 
 ## 先在本地找回一句原文
 
