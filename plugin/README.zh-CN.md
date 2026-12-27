@@ -58,6 +58,7 @@ python -X utf8 -m whale_memory quotable rows.json --source-texts chunks.json
 ## 检索配置与设计取舍
 
 - **表与折叠。** 默认选择 `facts`、`metrics`、`cards`、`identities`。[折叠程序](whale_memory/fold.py)排除删除标记和受影响的卡片，再按表名和内容组合成签名。内容依次取行文本、逐字引文、载荷中的 text，取首个可用项。同签名保留版本号最高的一行，同版本取后出现的行。来源和引句不同的记录也可同签名。事实或度量行同键多签名时标记冲突。程序不会仅因 `invalidated_at` 非空就删行，便于后续核查竞争版本。
+- **卡片删除标记。** 折叠时，程序逐项匹配[卡片内容](../ARCHITECTURE.md#record-views)。例如，删除对象为 `table` 时，正文提及 `table` 的卡片会被过滤。字段名、表名和来源编号不会触发过滤。原始记录保留。
 - **排序。** [内置 BM25](whale_memory/bm25.py) 使用 ASCII 词元和中文双字切分，`k1=1.5`，`b=0.75`。优先检索逐字引文，缺失时回退到行文本。可选的 `--multi-field` 模式将主体和正文分别按 3 和 1 加权。单靠词面重合难以识别同义改写或判断哪个冲突版本可信。
 - **决策记录。** [准入检查](whale_memory/decision.py)核对配置指纹、统计文件及其 SHA-256、语料与计数是否一致，以及可选的 UTC 复核日期。多跳占比至少为 0.30，或统计文件中的 `temporal_updates` 为真。审批人缺失或与决策人同名时标记 `self_approved`。显式提供的决策路径必须指向可读取的 JSON 文件。
 

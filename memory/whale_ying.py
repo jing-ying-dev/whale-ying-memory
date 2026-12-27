@@ -63,6 +63,31 @@ def _item_key(row, table):
     return None
 
 
+def _mentions(blob, obj):
+    """Use the same word boundaries and minimum length as the plugin."""
+    if not obj:
+        return False
+    if re.fullmatch(r"[0-9a-z_\-./ ]+", obj):
+        return re.search(r"(?<![0-9a-z_\-./])%s(?![0-9a-z_\-./])" % re.escape(obj), blob) is not None
+    return len(obj) >= 2 and obj in blob
+
+
+def _card_values(card):
+    """Match one content string at a time, excluding keys, IDs and other metadata."""
+    for field in ("agent", "action", "target", "result", "time_raw", "verbatim", "text"):
+        value = card.get(field)
+        if isinstance(value, str) and value:
+            yield value.lower()
+    quote = card.get("quote")
+    if isinstance(quote, str):
+        yield quote.lower()
+    elif isinstance(quote, dict):
+        for field in ("原文", "归一化"):
+            value = quote.get(field)
+            if isinstance(value, str) and value:
+                yield value.lower()
+
+
 def _fold_latest(rows):
     """Fold to latest (supersession current + drop discarded, as in our_integration.py)."""
     deleted_objs = set()
@@ -77,8 +102,7 @@ def _fold_latest(rows):
         if t == "deleted":
             continue
         if t == "cards" and deleted_objs:
-            txt = json.dumps(r, ensure_ascii=False, default=str).lower()
-            if any(obj in txt for obj in deleted_objs):
+            if any(_mentions(value, obj) for value in _card_values(r) for obj in deleted_objs):
                 continue
         k = r.get("_item_key")
         if t not in ("metrics", "facts") or k is None:

@@ -8,7 +8,6 @@ This view does not resolve which version is true at a given time.
 
 from __future__ import annotations
 
-import json
 import re
 
 from .model import Row
@@ -34,6 +33,22 @@ def _mentions(blob: str, obj: str) -> bool:
     return len(obj) >= 2 and obj in blob
 
 
+def _card_values(card):
+    """Match one content string at a time, excluding keys, IDs and other metadata."""
+    for field in ("agent", "action", "target", "result", "time_raw", "verbatim", "text"):
+        value = card.get(field)
+        if isinstance(value, str) and value:
+            yield value.lower()
+    quote = card.get("quote")
+    if isinstance(quote, str):
+        yield quote.lower()
+    elif isinstance(quote, dict):
+        for field in ("原文", "归一化"):
+            value = quote.get(field)
+            if isinstance(value, str) and value:
+                yield value.lower()
+
+
 def fold_latest(rows: list[Row]) -> list[Row]:
     # `deleted` 表 → 排除对应 cards 行（与 `our_system._fold_latest` 同一口径；
     # 2026-12-06 之前插件这边**漏了**这段，两个入口对同一份库给出不同答案）
@@ -50,8 +65,7 @@ def fold_latest(rows: list[Row]) -> list[Row]:
         if row.table == "deleted":
             continue
         if row.table == "cards" and deleted_objs:
-            blob = json.dumps(row.payload, ensure_ascii=False, default=str).lower()
-            if any(_mentions(blob, obj) for obj in deleted_objs):
+            if any(_mentions(value, obj) for value in _card_values(row.payload) for obj in deleted_objs):
                 continue
         key = _sig(row)
         old = picked.get(key)

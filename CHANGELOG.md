@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Fixed [#3](https://github.com/jing-ying-dev/whale-ying-memory/issues/3).
+  The plugin and standalone adapter now match deletion markers only against
+  [card content](ARCHITECTURE.md#record-views). A marker such as `table` no
+  longer hides unrelated cards. The adapter adopts the plugin's boundaries,
+  so `book` no longer matches `books` and one-character CJK markers no longer
+  filter cards.
+
 ## 0.3.0
 
 - Added a [local retrieval example](examples/offline_retrieval.py), English and
