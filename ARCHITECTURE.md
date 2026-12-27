@@ -40,10 +40,19 @@ so record which view was used.
 | [Plugin with folding enabled](plugin/whale_memory/fold.py) | P2 keeps one highest-version row per table and rendered text signature. It flags surviving alternatives for keyed facts and metrics. | Different source quotations or subjects can have the same signature. |
 | [Example](examples/offline_retrieval.py) | Select `raw` explicitly and disable folding. | A limited result window can still hide relevant rows. |
 
-The adapter removes deletion markers and cards whose serialized content contains a
-deleted object as a case-insensitive substring. The plugin has its own card matching
-rules. P2 can retain invalidated records. A conflict flag does not identify the
-right value for a particular date.
+When folding, both paths hide `deleted` markers and filter cards before choosing
+versions. They match the marker's `object` against each string separately in
+`agent`, `action`, `target`, `result`, `time_raw`, `verbatim`, `text`, a plain
+`quote`, or the `原文` and `归一化` values of a structured quote. Field names,
+table labels, IDs and other metadata do not count. A card about a table can
+still match `table`. The underlying records stay intact.
+
+Matching ignores case. For objects made up of ASCII letters, digits, spaces
+and `_ - . /`, adjacent letters, digits or those four punctuation marks block
+a match. Other objects require at least two characters and use substring
+matching. This changes the standalone adapter's old substring behavior.
+P2 can retain invalidated records. A conflict flag does not identify the right
+value for a particular date.
 
 ## Model-backed path
 
